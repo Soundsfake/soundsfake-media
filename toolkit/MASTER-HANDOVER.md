@@ -2,6 +2,12 @@
 
 Written 29 Nov 2026, 15:00 UK, when production moved to a new chat. Read this first, then the docs in §2 in priority order. Nothing from earlier chats is needed beyond this doc, the project docs, the project memory file and the GitHub toolkit.
 
+**Updated 29 Nov, ~16:10 UK (second chat):**
+- the daily slot moves to **15:30 UK from Mon 30 Nov** (§3);
+- the owner said "use the right models that you need": no Kling or VPN gate (§3 rule 14, §5);
+- the engine's caption-emphasis bug is fixed in `toolkit/` (§9 lesson 15);
+- the Ep 18 re-upload's YouTube details were fixed (§7).
+
 ---
 
 ## 0. Starter message for a new chat (owner pastes this)
@@ -42,7 +48,7 @@ Written 29 Nov 2026, 15:00 UK, when production moved to a new chat. Read this fi
    - §0 process;
    - §2 v8.3 changes: photoreal, the "inside your body" strand, YouTube-safe opening, Facebook short caption, sport = YouTube engine, 12k cap;
    - **§4 posting checklist (every episode, every time)**;
-   - **§5 video models, costs and Ep 21 lessons.**
+   - **§5 video models (Claude picks per shot), costs and the Ep 21–22 lessons.**
 2. `claude/RV6-rollback-24nov.md` + `claude/gpt-handoff-v8.2-rollback.md`: the base format v8.3 builds on. Also the rollback point if v8.3 underperforms.
 3. **`claude/production-v7.md`**:
    - §0 **episode table**: keep it updated; the next number comes from here;
@@ -53,7 +59,7 @@ Written 29 Nov 2026, 15:00 UK, when production moved to a new chat. Read this fi
 4. `claude/platform-rules.md`: TikTok For You feed (FYF) never-include list; **owner's hashtag rule (11 Nov)**.
 5. `claude/brand.md`: palette, fonts, logo. Its hashtag line is **superseded** by v8.3 §4.
 6. `claude/RV7-week-review-28nov.md`: the analysis behind v8.3 (realistic beats cartoon; Ep 18 Facebook breakout; YouTube search traffic).
-7. GPT notes: `claude/gpt-note-v8.3-production.md`, `claude/gpt-note-025-corrections.md`.
+7. GPT notes: `claude/gpt-note-v8.3-production.md`, `claude/gpt-note-025-corrections.md`, `claude/gpt-note-027-slot-and-models.md` (15:30 slot; mark the payoff clip "PAYOFF: start + end frames" instead of "KLING 3 PRO").
 8. Older docs (hook-checklist, gpt-brief, strategy-v*, video-kits/*): history only, where newer docs don't cover something.
 
 **Project memory** (`/projects/…/areas/sounds-fake-channel.md`) holds the owner's standing preferences. They're repeated in §3.
@@ -67,9 +73,9 @@ Written 29 Nov 2026, 15:00 UK, when production moved to a new chat. Read this fi
 3. **Budget:** **up to 12,000 credits per video** when it adds value. Don't spend it if it isn't needed. Make new footage; reuse footage only as a last resort. Ask only if a build would go over 12k.
 4. **Files:** never ask the owner to fetch or send files. Build everything yourself; redraw figures in code where sites are blocked.
 5. **Credentials:** never enter credentials. Don't change account settings unasked.
-6. **"Post it":** usually means **schedule for the normal slot** (16:00 UK), not publish now. Exception: if they say "post it now", schedule about 4 minutes ahead.
+6. **"Post it":** usually means **schedule for the normal slot** (**15:30 UK from 30 Nov**; 16:00 before), not publish now. Exception: if they say "post it now", schedule about 4 minutes ahead.
 7. **Schedule:**
-   - **one episode a day at 16:00 UK**;
+   - **one episode a day at 15:30 UK from Mon 30 Nov** (owner, 29 Nov 15:41; it was 16:00 from 22 to 29 Nov);
    - **sport Mon/Wed/Fri, science Tue/Thu/Sat/Sun**;
    - **episode numbers must air in order**: if the owner wants a later one sooner, swap the numbers (free re-render with `EP=N`) and update the queued posts.
 8. **Every post fully optimised** per v8.3 §4. Never drop a step that works.
@@ -94,7 +100,9 @@ Written 29 Nov 2026, 15:00 UK, when production moved to a new chat. Read this fi
       `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`
       `Claude-Session: https://claude.ai/code/session_014kXSnM8eJFv1zYQ97BUfUv`
       (or whatever session line the new chat's system gives).
-14. **VPN:** if ElevenLabs says a model is "not available in your region", ask the owner to check their VPN before switching models (29 Nov).
+14. **Models:** "Use the right models that you need" (owner, 29 Nov 15:41).
+    - Pick the best listed model for each shot and price it with `estimate_only` first, staying under the 12k cap.
+    - Don't hold a build for Kling or ask about the VPN. This replaces the morning's VPN rule.
 
 ---
 
@@ -114,7 +122,7 @@ Written 29 Nov 2026, 15:00 UK, when production moved to a new chat. Read this fi
    - For the YouTube cut, make a **clean edit of the opener still** (object removed).
 7. **Clips:**
    - **Run `estimate_only` first.**
-   - Use Veo 3.1 Fast (2,424 / 4 s) for the opener or payoff, Veo 3.1 Lite (1,212) for simple motion. Kling is the default when it's listed (§5).
+   - Pick the model per shot (§5): Veo 3.1 Fast (2,424 / 4 s) for the opener or payoff, Veo 3.1 Lite (1,212) for simple motion, Kling if it's listed again.
    - Use start+end frames when the end state matters (`creative_connect_flow_nodes` with `target_port: "end_frame"`).
 8. **QC every clip and still:**
    - contact sheet with `ffmpeg -vf "fps=4,scale=180:320,tile=16x1"`;
@@ -145,10 +153,18 @@ Written 29 Nov 2026, 15:00 UK, when production moved to a new chat. Read this fi
 
 - **Balance:** 133,449 credits on 29 Nov 15:00; resets about 8 Dec. Ep 21 (parasite) cost 7,559; Ep 22 (tonsils) 9,841.
 - **Image costs:** new image 190 · edit 433 · voice ~460 · transcription 0.
-- **Video:**
-  - **Kling 2.5 Turbo** (2,121 / 5 s) and **Kling 3 Pro** (3,393 / 5 s, start+end frames) are the defaults when ElevenLabs lists them. They disappeared on 29 Nov because of the owner's VPN; check again.
-  - **Veo 3.1 Fast**: 2,424 / 4 s, 1080p, start+end frames, `negative_prompt`. **Veo 3.1 Lite**: 1,212 / 4 s.
-  - **Seedance 2.5: never** (16.8k–37.6k per clip).
+- **Video** (owner, 29 Nov 15:41: "use the right models that you need"):
+  - **Working defaults:**
+    - **Veo 3.1 Fast** (2,424 / 4 s, 1080p, start+end frames, `negative_prompt`) for payoffs and known end states;
+    - **Veo 3.1 Lite** (1,212 / 4 s) for openers and simple motion.
+  - **Kling 2.5 Turbo** (2,121 / 5 s) and **Kling 3 Pro** (3,393 / 5 s, start+end frames):
+    - use them if ElevenLabs lists them again;
+    - not listed since the morning of 29 Nov, and still missing at 15:15 with the VPN off;
+    - the model list now shows US variants such as `bytedance-seedance-v2.5-us`;
+    - don't hold a build or ask about the VPN.
+  - **Listed but untried:** Veo 3.1 (full), Runway Gen-4.5, MiniMax H3 / H3 Max, FLUX 3 video, Gemini Omni Flash. Price with `estimate_only` and use one only when a shot needs something Veo can't do.
+  - **Seedance: never** (16.8k–37.6k per clip).
+- **Newer non-video models listed, untested:** `gpt-image-2.6-sunburst` (stills) and `eleven_text_to_sound_v3` (SFX). The proven ones stay the defaults until one is tried on a build.
 - **Prompts:**
   - Describe only what *should* be in frame. Never write "no hands / no instruments / penlight" in the positive prompt: Veo then adds black objects. Put exclusions in `negative_prompt`.
   - Use nature-documentary wording for anything near a body opening; Kling blocks anatomical words.
@@ -184,16 +200,16 @@ shortener false, smartLinkData {ids: []}, descendants [], hasNotReadNotes false
 
 ---
 
-## 7. Where things stand (29 Nov 2026, 15:00)
+## 7. Where things stand (29 Nov 2026, updated ~16:10)
 
 | Ep | Title | Status |
 |---|---|---|
-| 18 | Belly Button Stone | Published 26 Nov. Tags added by hand in YouTube Studio 28 Nov. A YouTube **re-upload went out 29 Nov 06:00** (scheduled 05:09 outside this chat; it has tags; the owner hasn't said whether it was theirs) |
+| 18 | Belly Button Stone | Published 26 Nov. Tags added by hand in YouTube Studio 28 Nov. A YouTube **re-upload went out 29 Nov 06:00** (`wAxCd3bhgS8`, scheduled 05:09 outside these chats). Fixed in Studio on 29 Nov with the owner's OK: category Entertainment → Science & Technology, tags 7 → 10, description hashtags → `#shorts #weird #science #bellybuttonstone` |
 | 19 | The F1 Driver Ordered to Crash (SPORT) | Published 27 Nov; YouTube tags added 28 Nov |
 | 20 | Fifteen Fish in One Sea Cucumber | Published 28 Nov; YouTube tags added 28 Nov |
 | **21** | **Tongue-Eating Parasite: A Fish's New Tongue** | **Published 29 Nov 08:55** on all four (YouTube `lIgbyfnNsMg`, Instagram `DgUcxH1hYdY`, TikTok `7713514418633510177`, Facebook `1802666107704121`) |
-| **22** | **Tonsil Stones: What Falls Out** | **Scheduled 29 Nov 16:00**: Metricool 446204538 (IG/TikTok), 446204604 (YouTube, 10 tags), 446204629 (Facebook) |
-| **23** | **next build: Mon 30 Nov = SPORT** | Waiting for GPT handoff 027 |
+| **22** | **Tonsil Stones: What Falls Out** | **Published 29 Nov 16:00** on all four (YouTube `K0-N37G9Yv4`, Instagram `DgVNw4YBrk-`, TikTok `7713624763041664295`, Facebook `2003007627326707`); Metricool 446204538 / 446204604 / 446204629 |
+| **23** | **next build: Mon 30 Nov 15:30 = SPORT** | Waiting for GPT handoff 027. First episode in the 15:30 slot |
 
 Full table: `production-v7.md` §0.
 
@@ -201,11 +217,17 @@ Full table: `production-v7.md` §0.
 
 ## 8. Open items / calendar
 
-- **~5 Dec: judge v8.3** against Eps 17–19 (targets in v8.3 §3). Also compare YouTube search traffic for Eps 18–20 (untagged until 28 Nov) against Ep 21+ (tagged from upload), and the Facebook short-caption test.
-- **Kling:** check whether it's listed again at the next build.
-- **Ep 18 06:00 re-upload:** ask the owner if it was theirs, if it matters.
-- **~8 Dec:** credits reset.
-- **YouTube Studio fixes:** tags on Eps 18–20 were done 28 Nov through Claude in Chrome with the owner's OK. Any future change to published videos needs the owner's OK first.
+- **~5 Dec: judge v8.3** against Eps 17–19 (targets in v8.3 §3).
+  - Also compare YouTube search traffic for Eps 18–20 (untagged until 28 Nov) against Ep 21+ (tagged from upload), and the Facebook short-caption test.
+  - **Caveat:** from Ep 23 the slot is 15:30, so posting time is a small second variable.
+- **Kling:** use it if it's listed again; otherwise Veo (§5). No VPN question.
+- **Ep 18 06:00 re-upload:** fixed in Studio on 29 Nov (§7). The owner hasn't said whether they scheduled it.
+- **Profile bios:** if any bio states a posting time (the 17 Nov plan was "New episode daily, 4:45pm"), it now needs 3:30pm. Profile settings are the owner's to change.
+- **~8 Dec:** credits reset (Tue 8 Dec, about 10:06 UK).
+- **YouTube Studio fixes:**
+  - tags on Eps 18–20 were done on 28 Nov through Claude in Chrome with the owner's OK;
+  - the Ep 18 re-upload was fixed on 29 Nov through the built-in browser, which is signed in to the channel;
+  - any future change to published videos needs the owner's OK first.
 
 ---
 
@@ -227,13 +249,23 @@ Fuller versions are in `production-v7.md` §10 and v8.3 §5.
 12. **Covers:** a single "story" image beats a split. Two lines, the stronger one in yellow.
 13. **Competitor videos:** YouTube and TikTok can't be opened from here; say so instead of guessing.
 14. **Journal sites** (PLOS, PMC, figshare) are blocked: redraw figures as labelled ILLUSTRATION.
+15. **Caption emphasis:**
+    - before 29 Nov, `emph` and `GLUE` entries written with punctuation or capitals ("stone.", "Carapus") never matched;
+    - so Eps 18–22 lost 5–7 yellow words each, and some word pairs split across captions;
+    - the engine now ignores case and punctuation on both sides;
+    - after any engine change, render a test frame and look at it.
 
 ---
 
 ## 10. Browsers and the owner's computer
 
 - **YouTube Studio edits:**
-  - the built-in browser was offline on 28 Nov;
-  - Claude in Chrome worked (the owner's Chrome, already signed in);
-  - in Studio: Details → "Show advanced settings" → Tags textbox → type the tags comma-separated → Save at about (1043, 80).
+  - the built-in browser (the owner's preferred browser) is signed in to the channel's Studio and worked on 29 Nov;
+  - it was offline on 28 Nov, so Claude in Chrome (the owner's Chrome, signed in) was used that day;
+  - in Studio:
+    1. open Details → "Show more";
+    2. in the Tags textbox, type the tags comma-separated, **then press Enter** (in the built-in browser the commas alone didn't turn them into tags);
+    3. set the Category dropdown;
+    4. click Save, top right (find it by name, because the pane is narrow);
+    5. reload the page and re-read the values to confirm.
 - **Owner approval:** always get it before changing published videos.

@@ -2,6 +2,10 @@
 
 Owner-approved on 28 Nov at 07:07. It builds on RV6 / v8.2 (the rollback format), which stays in force except where this changes it. **Rollback point:** if v8.3 underperforms, go back to claude/RV6-rollback-24nov.md plus claude/gpt-handoff-v8.2-rollback.md exactly as they stood on 24 Nov. Evidence for every change: claude/RV7-week-review-28nov.md. **Posting: follow §4 on every episode.**
 
+**29 Nov updates (owner):**
+- daily slot **15:30 UK from Mon 30 Nov** (§1, §4.1);
+- "use the right models that you need" (§5).
+
 ## 0. Process (owner, 28 Nov; corrected 08:06)
 
 - **Production:** once the owner signs off a video's plan and credits, Claude builds it without asking permission again: image and clip generation, fixes and re-takes within the cap, QC, captions and cover. (Owner, 28 Nov 07:52: "You don't need to keep asking permission, I authorised you to make the video.") Sending the day's handoff is the go-ahead to build.
@@ -31,7 +35,7 @@ Owner-approved on 28 Nov at 07:07. It builds on RV6 / v8.2 (the rollback format)
   - EP tag (plus SPORT on sport days);
   - RECONSTRUCTION / ILLUSTRATION on the end source card and in the caption only;
   - at most one graph or meter per video.
-- **Schedule:** one new episode a day at 16:00 UK. Sport Mon/Wed/Fri, science Tue/Thu/Sat/Sun.
+- **Schedule:** one new episode a day at **15:30 UK from Mon 30 Nov** (owner, 29 Nov 15:41; 16:00 until then). Sport Mon/Wed/Fri, science Tue/Thu/Sat/Sun.
 
 ## 2. Changes in v8.3
 
@@ -62,7 +66,7 @@ Owner-approved on 28 Nov at 07:07. It builds on RV6 / v8.2 (the rollback format)
 
 6. **Spend the clip budget on the payoff.**
    - Two or three clips (unchanged).
-   - Use Kling 3 Pro for the payoff clip when a hand or tool touches a body or object and realism matters (Ep 18's extraction).
+   - For the payoff clip, when a hand or tool touches a body or object and realism matters (Ep 18's extraction), use a model that takes start + end frames: Kling 3 Pro when listed, otherwise Veo 3.1 Fast (§5).
    - **Budget (owner, 28 Nov 07:26): up to 12,000 credits per video if it adds value to the production, but don't spend it if it isn't needed. Make new footage; reuse footage only as a last resort.**
 
 7. **Stopped:**
@@ -84,6 +88,8 @@ After 7 episodes (by ~5 Dec), compare against Eps 17–19:
 
 If Instagram drops back below ~200 median or Facebook goes flat, roll back to RV6 / v8.2. The YouTube read also compares search traffic before and after tags were restored (Eps 18–20 untagged; Ep 21 onwards tagged).
 
+**Timing caveat:** the slot moves from 16:00 to 15:30 from Ep 23 (owner, 29 Nov), so posting time is a small second variable in this read.
+
 ## 4. Posting checklist: every episode, every time (owner, 28 Nov 16:31)
 
 > "Make sure all videos get posted as optimised as possible in line with your most recent analyse each time and never forget steps that are working."
@@ -97,7 +103,7 @@ If Instagram drops back below ~200 median or Facebook goes flat, roll back to RV
 
 **Cause:** these steps lived in old chats and case kits, not in the current production doc. **This section is now the single source for posting.** It overrides the hashtag lines in brand.md (8–10 Nov) and in the GPT caption template (17 Nov / v8). Claude rewrites GPT's hashtags to match.
 
-### 4.1 Metricool: three posts at 16:00 UK
+### 4.1 Metricool: three posts at 15:30 UK (from 30 Nov; 16:00 before)
 
 | Post | Networks | Why separate |
 |---|---|---|
@@ -179,26 +185,47 @@ After scheduling, Claude re-reads the posts with getScheduledPosts and checks th
 | Ep 19 (HhEu4c2Xknk) | weird, crashgate, f1 crashgate, singapore 2008, nelson piquet jr, fernando alonso, renault f1, formula 1, f1 history, sounds fake |
 | Ep 20 (IKc_yIGFXS8) | weird, pearlfish, sea cucumber, fish inside sea cucumber, pearlfish sea cucumber, weird animals, marine biology, ocean science, true story, sounds fake |
 
-## 5. Video models and costs (from 29 Nov 2026, Ep 21)
+**Done 29 Nov, ~15:50:** Ep 18's 06:00 re-upload (`wAxCd3bhgS8`), in the built-in browser with the owner's OK:
+- category: Entertainment → Science & Technology;
+- tags: 7 → 10 (added navel stone, belly button, true story);
+- description hashtags: `#SoundsFake #Science #HumanBody` → `#shorts #weird #science #bellybuttonstone`.
 
-**Kling was unavailable during the Ep 21 build ("not available in your region") because the owner's VPN was on by accident.** It is not withdrawn. Kling 2.5 Turbo / 3 Pro stay the defaults whenever ElevenLabs lists them. If they disappear again, ask the owner to check the VPN before switching. At 08:30 on 29 Nov, with the VPN off, Kling had not yet reappeared in the model list; check again at the next build.
+## 5. Video models and costs (from 29 Nov 2026)
 
-Proven fallbacks (priced with `estimate_only` before every run):
+**Owner, 29 Nov 15:41: "Use the right models that you need."**
+- Claude picks the model for each shot from what ElevenLabs lists, prices it with `estimate_only` first, and stays under the 12k cap.
+- Builds don't wait for Kling, and the owner isn't asked about the VPN. This replaces the morning's "check the VPN first" rule.
+
+**Kling 2.5 Turbo / 3 Pro:**
+- They have not been listed since the morning of 29 Nov (the Eps 21–22 builds). The first message was "not available in your region", while the owner's VPN was on.
+- They were still missing at 15:15 with the VPN off. The model list now shows US variants such as `bytedance-seedance-v2.5-us`.
+- Use them again if they reappear.
+
+**Working defaults:** Veo 3.1 Fast for payoffs and known end states, Veo 3.1 Lite for openers (table below).
+
+**Listed but untried:**
+- video: Veo 3.1 (full), Runway Gen-4.5, MiniMax H3 / H3 Max, FLUX 3 video, Gemini Omni Flash;
+- stills: `gpt-image-2.6-sunburst`;
+- SFX: `eleven_text_to_sound_v3`.
+
+Try one when a shot needs it, priced first. The proven models stay the defaults until then.
+
+Proven models (priced with `estimate_only` before every run):
 
 | Model | 4 s clip | Use |
 |---|---|---|
-| **Veo 3.1 Fast** | 2,424 | Payoff clips. Takes start + end frames (`end_frame` port), like Kling 3 Pro. Ep 21's stone-falls-out clip landed first time. |
+| **Veo 3.1 Fast** | 2,424 | Payoff clips. Takes start + end frames (`end_frame` port), like Kling 3 Pro. Ep 22's stone-falls-out clip (Tonsil Stones) landed first time. |
 | **Veo 3.1 Lite** | 1,212 | Openers and simple motion. 1080p, 9:16, 4/6/8 s. |
 | Seedance 2.5 | 16,800 at 720p, 37,600 at 1080p | **Never.** Over the per-video cap on its own. |
 
 Settings: `generate_audio: false`, and a `negative_prompt` listing what must not appear.
 
-**Lessons from Ep 21:**
+**Lessons from the Tonsil Stones build (built as Ep 21, aired as Ep 22):**
 1. **Positive prompts must not mention objects that shouldn't appear.** "Penlight… no hands, no instruments" produced a black object sweeping through the frame (2,424 wasted). The retake that only described the mouth was clean. Put exclusions in `negative_prompt` only.
-2. **Scribe word timing can lag after a "…" pause.** On Ep 21 it put "this" 0.3 s late, so `keep_before` missed the gap. Measure the quiet run in the tightened voice and insert the pause there; never anchor on Scribe's time.
+2. **Scribe word timing can lag after a "…" pause.** On the tonsil build it put "this" 0.3 s late, so `keep_before` missed the gap. Measure the quiet run in the tightened voice and insert the pause there; never anchor on Scribe's time.
 3. **Match framing across a still→clip cut.** The still should end at the clip's zoom, otherwise the cut jumps.
 
-Ep 21 spend: **9,841 credits**:
+Tonsil Stones (Ep 22) spend: **9,841 credits**:
 - voice: 476;
 - 6 stills: 1,140;
 - 5 edits: 2,165;

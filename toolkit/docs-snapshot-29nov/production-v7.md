@@ -1,5 +1,11 @@
 # Sounds Fake: production format v7 (from 15 Nov 2026, updated 18 Nov)
 
+> **29 Nov:**
+> - Daily slot is **15:30 UK from Mon 30 Nov** (owner).
+> - The engine's caption-emphasis bug is fixed: entries with punctuation or capitals were ignored on Eps 18–22 (section 4).
+> - The engine and every build script are now permanent in GitHub `toolkit/`.
+> - Model choice: production-v8.3 §5.
+>
 > **26 Nov:** read section 10 (lessons from Episode 18) before every build: no exaggeration in video prompts, start+end frames when the real shape matters, check raw SFX levels, splice the voice on measured silence not transcript times, check audio at every edit point before sending.
 >
 > **24 Nov (RV6, from Episode 17):** partial rollback of RV5 for a three-episode test: frame one is a moving clip with only the first caption (no cover/title text), the cover is back as the last 0.4 s, two or three paid clips (~6,000–8,500), one cut for all platforms, DETAILS IN CAPTION pill back, RECONSTRUCTION/ILLUSTRATION only on the source card and in the caption, compulsory gross / extreme number / about-you topic with a visible payoff. See claude/RV6-rollback-24nov.md and claude/gpt-handoff-v8.2-rollback.md.
@@ -15,7 +21,7 @@ Built from the 15 Nov diagnosis (claude/diagnosis-15nov.md and the full report, 
 4. **No spoken "Sounds fake." sign-off** (confirmed 17 Nov): ending on the payoff is what loops.
 5. **No formal six-video A/B opening test for now.** At 300–1,600 views a video, one or two subscribers is noise. Review every three episodes instead.
 6. **Budget:** the owner is topping up ElevenLabs, so three paid clips stay the standard. Still reuse clips and use code animation wherever it reads clearly.
-7. **Profile actions (owner):** pin urine and beer on TikTok and Instagram; YouTube playlist "Sounds Fake episodes"; bios "New episode daily, 4:45pm"; verify the YouTube account (custom covers failed on Episode 5: "Could not upload video thumbnail").
+7. **Profile actions (owner):** pin urine and beer on TikTok and Instagram; YouTube playlist "Sounds Fake episodes"; bios "New episode daily, 4:45pm" (if that went in, it needs 3:30pm from 30 Nov); verify the YouTube account (custom covers failed on Episode 5: "Could not upload video thumbnail").
 
 ## 0. Episode numbers (owner, 16 Nov: "give people a reason to follow")
 Every video carries an episode number, on screen and in the caption.
@@ -43,15 +49,15 @@ Every video carries an episode number, on screen and in the caption.
 | 19 | The F1 Driver Ordered to Crash (Singapore GP 2008 Crashgate; Renault admitted at the WMSC, 21 Sep 2009; GPT handoff 023; SPORT) | Fri 27 Nov, 16:00 (Metricool id 444447172, all four platforms, one cut) |
 | 20 | Fifteen Fish in One Sea Cucumber (Meyer-Rochow 1977: 15 Carapus mourlani in one Bohadschia argus; 16th inside a fish from his 2016 recollection; GPT handoff 024; first v8.3 build) | Sat 28 Nov, 16:00 (Metricool ids 445223713 IG/TikTok/YT full caption; 445223721 Facebook short caption) |
 | 21 | Tongue-Eating Parasite: A Fish's New Tongue (Cymothoa exigua; Brusca & Gilligan, Copeia 1983; GPT handoff 026; owner asked for it first, so it took Ep 21; Veo 3.1 clips; 7,559 credits) | Sun 29 Nov, 08:55 (owner: "post it now"; Metricool ids 446210999 IG/TikTok, 446211040 YouTube with 9 tags, 446211054 Facebook short caption) |
-| 22 | Tonsil Stones: What Falls Out (GPT handoff 025; built as Ep 21, re-rendered as Ep 22 free; first build under the §4 posting checklist; YouTube-safe cut; 9,841 credits) | Sun 29 Nov, 16:00 (Metricool ids 446204538 IG/TikTok, 446204604 YouTube with 10 tags, 446204629 Facebook short caption) |
-| 23 | Next build (Mon = sport) | — |
+| 22 | Tonsil Stones: What Falls Out (GPT handoff 025; built as Ep 21, re-rendered as Ep 22 free; first build under the §4 posting checklist; YouTube-safe cut; 9,841 credits) | Sun 29 Nov, 16:00, published on all four (Metricool ids 446204538 IG/TikTok, 446204604 YouTube with 10 tags, 446204629 Facebook short caption; YouTube K0-N37G9Yv4, Instagram DgVNw4YBrk-, TikTok 7713624763041664295, Facebook 2003007627326707) |
+| 23 | Next build (Mon 30 Nov = sport; GPT handoff 027) | Mon 30 Nov, 15:30 (first in the new slot) |
 
 - **On screen:** a small yellow "EP. N" tag in the top-left corner (y≈250) from 0.25 s to the end, so frame one stays clear. During the payoff a yellow "FOLLOW FOR EPISODE N+1" pill at y≈1590 (y≈1650 when the source card sits low). Keep the source card clear of the tag (y≈420 at the top, or y≈1460 low when a face fills the top).
 - **Cover:** a yellow "EPISODE N" pill above the title.
 - **Cover as the last frames (from Episode 8):** append the cover image as the last 0.4 s of the video. Uploading a custom image as a Shorts thumbnail is limited to YouTube Partner Program channels, but any channel can pick a frame from the video, so this makes the cover selectable on YouTube.
 - **Caption:** starts "Episode N: <hook>", ends with a short question for comments (e.g. "Would you sniff it? 👃") and then "Follow for Episode N+1." before the hashtags. Put the same question in the first comment (Metricool firstCommentText, e.g. "Would you sniff it? 👃 Yes or no 👇") (owner, 18 Nov).
 - **YouTube and TikTok titles:** end with " | Ep. N".
-- **Posting slot:** 4:45pm UK daily. The owner can pull episodes forward (21 Nov: Ep 9 at 07:10, Ep 10 at 12:00, Ep 11 at 16:45). Always keep episode numbers airing in order: move earlier episodes forward rather than letting a later number go out first.
+- **Posting slot:** **15:30 UK daily from Mon 30 Nov 2026** (owner, 29 Nov); 16:00 from 22 to 29 Nov; 4:45pm before that. The owner can pull episodes forward (21 Nov: Ep 9 at 07:10, Ep 10 at 12:00, Ep 11 at 16:45). Always keep episode numbers airing in order: move earlier episodes forward rather than letting a later number go out first.
 - Keep the next number in this table up to date when a video is scheduled.
 
 ## 1. Script (GPT writes, Claude checks)
@@ -90,7 +96,7 @@ Polite lab science (a protein, a molecule, a chemical process) needs a gross or 
 - **Real footage of real events:** don't use broadcast clips found online (owner asked, 17 Nov). The rights holder is usually unknown, and a copyright strike on a new channel costs more than one video gains. Use a reconstruction labelled "RECONSTRUCTION", or free stock clips (Pexels, Pixabay) for generic real footage.
 
 ## 4. Captions, labels and cards (rebuilt render engine)
-- Captions follow the words: Montserrat ExtraBold 86 px, white with a black stroke, yellow on the problem and fix words. Phrases break at punctuation, chunks run up to 5 words or 22 characters, and never end on a function word or split pairs like "ice cream". Position y≈1290.
+- Captions follow the words: Montserrat ExtraBold 86 px, white with a black stroke, yellow on the problem and fix words. Since the 29 Nov engine fix, `emph` entries ignore case and punctuation; before it, entries like "stone." stayed white on Eps 18–22. Phrases break at punctuation, chunks run up to 5 words or 22 characters, and never end on a function word or split pairs like "ice cream". Position y≈1290.
 - Step labels: white bold on a dark rounded box at y≈330 (lower if the subject sits there). Keep labels short enough to fit the width (about 24 characters at size 66). Yes/no verdicts work as green and red pills ("SKIN BACTERIA: YES", "EAT: NO"); move them left-aligned or smaller if they would cover a face.
 - Source card during the payoff: a yellow pill plus 2 short lines (who, year, the key caveat). The pill reads "RESEARCH STAGE" for lab science and "TRUE STORY" for real events (`source_card(lines, pill_text=...)`). Put it low (y≈1460–1545) when a face fills the top of the frame.
 
@@ -116,7 +122,7 @@ Polite lab science (a protein, a molecule, a chemical process) needs a gross or 
 - Costs: voice about 445, new images about 190, image edits about 433, paid clips about 2,121, sound effects about 17. A three-clip episode is about 7,400–9,200 (Episode 5: 8,499; Episode 6: 9,181; Episode 7: 7,443; Episode 8: 8,932; Episode 9: 8,501; Episode 10: 8,539; Episode 11: 7,515; Episode 12: 10,235 including a 2,554 re-do; Episode 13: 7,915; Episode 15: 4,078 with one clip, three stills and a 433 re-do; Episode 16: 3,384 with one clip and four stills; carousel 1: 1,140; Episode 17: 7,447 with three clips (one unused); balance about 67,700 on 25 Nov; Episode 18: about 18,040 after the owner said "use more credits, make it as good as you can" (≈5,500 of it wasted on two extraction takes, see section 10); balance about 49,700 on 26 Nov; Episode 19: about 9,330 with three clips, the crash in Kling 3 Pro with start+end frames, first time clean; balance about 40,400 on 27 Nov; Episode 20: about 10,270 with three clips (owner raised the cap to 12,000 on 28 Nov); balance about 29,800 on 28 Nov, reset about 8 Dec). Kling 3 Pro clips cost 3,393 (5 s, 1080p, no audio) against 2,121 for kling-2.5-turbo; it takes start AND end frames.
 - About 38,400 credits were left on 17 Nov before Episode 7 (about 31,000 after it, about 22,000 after Episode 8 and about 13,500 after Episode 9). The owner topped up on 19 Nov: 123,550 credits left on 19 Nov, after Episode 9, until the reset on about 8 Dec (roughly 14 three-clip episodes).
 - Remakes reuse every paid clip that still fits and change the voice, the edits and the render (about 3,000). Candidate: nappies (48.8% stayed, 42% average viewed).
-- The rebuilt render engine (sf_engine.py) and the builds (build_fat.py, build_gold.py, build_ep7.py, build_ep8.py, build_ep9.py, build_ep10.py, build_ep11.py, build_ep12.py, build_ep13.py (+ ep13/make_cover.py, reusable code scoreboard class Board), build_ep16.py (photon specks, eye icon, 1,000x meter, peak graph, office-hours sign), build_ep15.py (code card tracker, big slam cards, match clock, loyalty card; TIKTOK=1 renders the TikTok copy)) are in the 15–18 Nov analysis chat's workspace, not the build chat's. They aren't saved anywhere permanent yet.
+- The rebuilt render engine (sf_engine.py) and the builds (build_fat.py, build_gold.py, build_ep7.py, build_ep8.py, build_ep9.py, build_ep10.py, build_ep11.py, build_ep12.py, build_ep13.py (+ ep13/make_cover.py, reusable code scoreboard class Board), build_ep16.py (photon specks, eye icon, 1,000x meter, peak graph, office-hours sign), build_ep15.py (code card tracker, big slam cards, match clock, loyalty card; TIKTOK=1 renders the TikTok copy)) were in the 15–18 Nov analysis chat's workspace. **Since 29 Nov they're saved permanently in GitHub `Soundsfake/soundsfake-media` `toolkit/` (restore with `bash toolkit/setup.sh`).**
 
 ## 10. Lessons from Episode 18 (26 Nov, owner: "learn from your mistakes today so they don't happen again")
 Each one cost a re-render or credits. Apply them on every build.
