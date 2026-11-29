@@ -49,6 +49,7 @@ Written 29 Nov 2026, 15:00 UK, when production moved to a new chat. Read this fi
    - §2 v8.3 changes: photoreal, the "inside your body" strand, YouTube-safe opening, Facebook short caption, sport = YouTube engine, 12k cap;
    - **§4 posting checklist (every episode, every time)**;
    - **§5 video models (Claude picks per shot), costs and the Ep 21–22 lessons.**
+   - **§6 retention rules (every build).**
 2. `claude/RV6-rollback-24nov.md` + `claude/gpt-handoff-v8.2-rollback.md`: the base format v8.3 builds on. Also the rollback point if v8.3 underperforms.
 3. **`claude/production-v7.md`**:
    - §0 **episode table**: keep it updated; the next number comes from here;
@@ -254,6 +255,7 @@ Fuller versions are in `production-v7.md` §10 and v8.3 §5.
     - so Eps 18–22 lost 5–7 yellow words each, and some word pairs split across captions;
     - the engine now ignores case and punctuation on both sides;
     - after any engine change, render a test frame and look at it.
+16. **Retention (owner, 29 Nov):** watch-to-the-end drives views. Hold the moving hook for the first 6–8 s, no static stills in the first 10 s, and open a loop in line 1 with the payoff in the last 3 s. Full rules and the Ep 18 vs Ep 22 evidence are in v8.3 §6.
 
 ---
 

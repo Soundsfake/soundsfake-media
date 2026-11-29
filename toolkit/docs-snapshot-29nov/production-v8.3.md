@@ -232,3 +232,32 @@ Tonsil Stones (Ep 22) spend: **9,841 credits**:
 - Veo Fast opener (unused, artifact): 2,424;
 - Veo Fast payoff: 2,424;
 - Veo Lite opener: 1,212.
+
+## 6. Retention: build for watch-to-the-end (owner, 29 Nov 21:27)
+
+> "Keep working on retention for the shorts, the higher the % that watch to the end, the more views."
+
+**Evidence: Facebook retention curves, 29 Nov 21:24.**
+
+| | Ep 18 Belly Button (3 days) | Ep 22 Tonsil Stones (5 h) |
+|---|---|---|
+| Still watching at ~0:04 | ~65% | ~25–30% |
+| Still watching at the end | **37%** at 0:24 | ~15% |
+| After 0:05 | slow, steady decline | flat |
+
+- Ep 22 loses most viewers between 0:02 and 0:04. Anyone still there at 0:05 stays to the end, so the middle and the ending are fine. **The problem is the first four seconds.**
+- In the Ep 22 build, the moving opener (the stone on the tonsil) lasts only the first 7 words, about 2.5 s. It then cuts to slow-zoom stills of the "you" set-up: brushing, breath check, throat.
+- Ep 18 stayed on the moving hook clip (the plug in the navel, zooming in) for the first 24 words, about 8 s, and only then went to the cross-section and the extraction.
+- So the early drop matches the moment the hook subject leaves the screen and stills replace motion.
+
+**Rules from Ep 23:**
+1. **Hold the hook for the first 6–8 s.** CLIP 1 shows the hook subject moving for the whole first sentence, about 6–8 s, using a longer clip or a slow push-in. The "you" set-up comes after.
+2. **No still without motion in the first 10 s.** After that, a still runs for at most 2 s unless something animates on it (a code animation, a crossfade between stage edits, a label landing).
+3. **Line 1 opens a loop.** It states the shocking thing and promises the payoff: "…and wait till you see what comes out." The payoff lands only in the last 3 s.
+4. **Stay short.** Aim for 20–24 s (65–80 words), and cut any line that doesn't move the story towards the payoff.
+5. **The payoff is the last thing on screen.** End within 0.5 s of it, then the 0.4 s cover (unchanged).
+6. **Measure every episode.**
+   - The owner's Facebook retention screenshots: % still watching at 0:03, 0:05 and the end.
+   - Instagram skip rate and average watch from Metricool.
+   - Targets: **≥60% at 0:05 and ≥35% at the end** (Ep 18's curve).
+   - Log the numbers in the episode table notes and compare in the ~5 Dec review.
