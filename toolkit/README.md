@@ -27,6 +27,7 @@ Backed up 29 Nov 2026 so a new Claude chat can rebuild episodes exactly as befor
   - To add a pause, measure the quiet run in `vo_t` and insert silence (see `builds/ep21/build_ep21.py`).
 - `E.StillShot(path, t0, t1, s0, s1, c0, c1, punch)` and `E.ClipShot(path, t0, t1, src_in, src_out, zoom, zoom_end, punch)`.
 - `E.caption_overlays(W2, emph_set, y=1290)`: add word pairs to `E.GLUE` so they never split.
+  - `emph_set` and `GLUE` entries ignore case and punctuation, so `'stone.'` and `'stone'` both work. Before the 29 Nov fix, entries with punctuation or capitals never matched: Eps 18–22 lost 5–7 yellow words each.
 - `E.Overlay(img, t0, t1, x, y, pop, fade)`, `E.pill_img(text, size, fg, bg, pad, weight, arrow)`, `E.source_card(lines, pill_text)`.
 - Custom overlay classes only need `draw(canvas, t)`. Put background-replacing ones (cutaways, `CleanOpen`) at the front of the overlay list.
 - `E.mix(DUR, vo_t, music=..., sfx=[(path_or_array, t, dB)], music_db_gap=-17)`: use -21 for pauses longer than 0.5 s.

@@ -381,7 +381,17 @@ NO_END = {'a', 'an', 'the', 'to', 'of', 'your', 'and', 'but', 'so', 'that', 'int
           'for', "it's", 'you', 'is', 'was'}
 
 
-GLUE = set()  # pairs of lowercase words that must stay on the same caption
+GLUE = set()  # pairs of words that must stay on the same caption (case/punctuation ignored)
+
+# Fixed 29 Nov 2026: emph and GLUE entries used to be compared raw against words stripped of
+# punctuation, so entries written with it ('stone.', ('belly', 'button.')) never matched.
+# Both sides now go through _norm.
+_PUNCT = '.,?!:;…"\'“”‘’'
+
+
+def _norm(s):
+    """Lower-case a word and strip surrounding punctuation, so 'Stone.' matches 'stone'."""
+    return s.lower().replace('’', "'").strip(_PUNCT)
 
 
 def _fits(ch, max_words, max_chars):
@@ -391,11 +401,12 @@ def _fits(ch, max_words, max_chars):
 def _split(ch, max_words, max_chars):
     if _fits(ch, max_words, max_chars) or len(ch) == 1:
         return [ch]
+    glue = {(_norm(a), _norm(b)) for a, b in GLUE}
     best = None
     for k in range(1, len(ch)):
-        last = ch[k - 1]['text'].lower().strip('.,?!')
-        first = ch[k]['text'].lower().strip('.,?!')
-        if last in NO_END or (last, first) in GLUE:
+        last = _norm(ch[k - 1]['text'])
+        first = _norm(ch[k]['text'])
+        if last in NO_END or (last, first) in glue:
             continue
         a, b = ch[:k], ch[k:]
         score = max(len(' '.join(x['text'] for x in a)), len(' '.join(x['text'] for x in b)))
@@ -410,7 +421,9 @@ def _split(ch, max_words, max_chars):
 def caption_overlays(words, emph, y=1290, max_words=5, max_chars=22, size=86, end_pad=0.25,
                      first_from_zero=True):
     """Phrases end at punctuation; long phrases are split into balanced chunks that never
-    end on a function word. Returns Overlay objects."""
+    end on a function word. `emph` words go yellow (case/punctuation ignored).
+    Returns Overlay objects."""
+    emph_n = {_norm(e) for e in emph}
     ws = [w for w in words if not w['text'].startswith('[')]
     phrases, cur = [], []
     for w in ws:
@@ -430,8 +443,7 @@ def caption_overlays(words, emph, y=1290, max_words=5, max_chars=22, size=86, en
         text = ' '.join(x['text'] for x in ch).upper()
         cols = []
         for x in ch:
-            key = x['text'].lower().strip('.,?!')
-            cols.append(YELLOW if key in emph else (255, 255, 255))
+            cols.append(YELLOW if _norm(x['text']) in emph_n else (255, 255, 255))
         img = text_img(text, size=size, colors=cols)
         if img.width > W - 60:
             s = (W - 60) / img.width
