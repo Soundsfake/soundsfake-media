@@ -210,7 +210,7 @@ shortener false, smartLinkData {ids: []}, descendants [], hasNotReadNotes false
 | 20 | Fifteen Fish in One Sea Cucumber | Published 28 Nov; YouTube tags added 28 Nov |
 | **21** | **Tongue-Eating Parasite: A Fish's New Tongue** | **Published 29 Nov 08:55** on all four (YouTube `lIgbyfnNsMg`, Instagram `DgUcxH1hYdY`, TikTok `7713514418633510177`, Facebook `1802666107704121`) |
 | **22** | **Tonsil Stones: What Falls Out** | **Published 29 Nov 16:00** on all four (YouTube `K0-N37G9Yv4`, Instagram `DgVNw4YBrk-`, TikTok `7713624763041664295`, Facebook `2003007627326707`); Metricool 446204538 / 446204604 / 446204629 |
-| **23** | **Million-Dollar Basketball Shot** | **Scheduled Mon 30 Nov 15:30** on Instagram, TikTok and YouTube (Metricool 447671255, 447671373). **Facebook held back** by the owner until Ep 22 shows whether it passes 60k there. The FB short caption is in the Ep 23 posting notes. 13,638 credits |
+| **23** | **Million-Dollar Basketball Shot** | **Published Mon 30 Nov 15:30** on Instagram (`DgXu5IAhnCR`), TikTok (`7713987632677555489`) and YouTube (`lcLxYGMdYaI`); **Facebook at 16:54** (`1153680980859560`, owner held it back, then said "post it now"). Metricool 447671255 / 447671373 / 448075984. 13,638 credits |
 | **24** | **next build: Tue 1 Dec 15:30 = science** | Waiting for GPT handoff 029 |
 
 Full table: `production-v7.md` §0.
