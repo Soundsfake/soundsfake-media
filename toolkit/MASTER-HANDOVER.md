@@ -92,7 +92,7 @@ Written 29 Nov 2026, 15:00 UK, when production moved to a new chat. Read this fi
     - EP tag top-left;
     - "FOLLOW FOR EPISODE N+1" pill on the payoff;
     - source card with RECONSTRUCTION/ILLUSTRATION;
-    - the cover is the last 0.4 s and the custom thumbnail.
+    - the cover is **only** the custom thumbnail: no end cover frame (owner, 30 Nov: it hurts retention).
 12. **Graphic or medical topics:** a separate **YouTube-safe cut** (clean first second, shorter graphic close-up, clean YouTube cover).
 13. **Commits to the media repo:**
     - commit as `git -c user.name="Sounds Fake" -c user.email="noreply@soundsfake.invalid"`;
@@ -132,7 +132,7 @@ Written 29 Nov 2026, 15:00 UK, when production moved to a new chat. Read this fi
 9. **Build:**
    - Copy `eptl/build.py` and adapt the shots to the word indices. **Print the word list with indices first, because off-by-one mistakes happen.**
    - Render the main cut, then `YT=1` for the YouTube cut. Make covers with `make_cover.py` (two lines, each under about 16 characters; `EP=N`).
-   - Append the covers and check loudness: about -14 LUFS, peak under -1 dBFS.
+   - Don't append the cover (dropped 30 Nov). Check loudness: about -14 LUFS, peak under -1 dBFS.
 10. **Audio check:**
     - every voice join must sit below -40 dB;
     - **measure** any intended pause in the tightened voice (§9 lesson 2);
@@ -197,7 +197,7 @@ shortener false, smartLinkData {ids: []}, descendants [], hasNotReadNotes false
 
 `updateScheduledPost` needs the full `info` plus `id` and `uuid`. It returns a **new id**; the uuid stays the same.
 
-**Known quirk:** YouTube custom thumbnails sometimes fail ("Could not upload video thumbnail"; channel not verified). The 0.4 s cover end frame is the fallback.
+**Known quirk:** YouTube custom thumbnails sometimes fail ("Could not upload video thumbnail"; channel not verified). The end-frame fallback was dropped on 30 Nov, so if the upload fails, pick a frame in Studio (with the owner's OK).
 
 ---
 
@@ -255,6 +255,7 @@ Fuller versions are in `production-v7.md` §10 and v8.3 §5.
     - so Eps 18–22 lost 5–7 yellow words each, and some word pairs split across captions;
     - the engine now ignores case and punctuation on both sides;
     - after any engine change, render a test frame and look at it.
+17. **First seconds (30 Nov review of the 60k Facebook posts):** the hook object is big and centred in frame one, something changes by 1 s, line 2 escalates the same mystery, and there are no lifestyle set-up stills before 8 s. See v8.3 §6.1.
 16. **Retention (owner, 29 Nov):** watch-to-the-end drives views. Hold the moving hook for the first 6–8 s, no static stills in the first 10 s, and open a loop in line 1 with the payoff in the last 3 s. Full rules and the Ep 18 vs Ep 22 evidence are in v8.3 §6.
 
 ---

@@ -20,7 +20,7 @@ Owner-approved on 28 Nov at 07:07. It builds on RV6 / v8.2 (the rollback format)
 - **Opening:**
   - Frame one is a moving paid clip of the most visceral or absurd moment, with only the first caption line on screen.
   - No title card or cover text in the video.
-  - The cover goes in as the last 0.4 s (and is attached as the custom thumbnail).
+  - ~~The cover goes in as the last 0.4 s~~ **Dropped 30 Nov (owner: it hurts retention).** The cover is only the custom thumbnail (`videoThumbnailUrl`).
   - "DETAILS IN CAPTION ↓" pill at 0.25–6 s.
 - **Topic rule:**
   - At least one of: gross, an extreme number or record, or about the viewer's own body/home.
@@ -255,9 +255,31 @@ Tonsil Stones (Ep 22) spend: **9,841 credits**:
 2. **No still without motion in the first 10 s.** After that, a still runs for at most 2 s unless something animates on it (a code animation, a crossfade between stage edits, a label landing).
 3. **Line 1 opens a loop.** It states the shocking thing and promises the payoff: "…and wait till you see what comes out." The payoff lands only in the last 3 s.
 4. **Stay short.** Aim for 20–24 s (65–80 words), and cut any line that doesn't move the story towards the payoff.
-5. **The payoff is the last thing on screen.** End within 0.5 s of it, then the 0.4 s cover (unchanged).
+5. **The payoff is the last thing on screen.** End within 0.5 s of it. **No cover frame at the end** (owner, 30 Nov: it hurts retention). The cover goes only as the custom thumbnail. If YouTube refuses it ("Could not upload video thumbnail"), pick a frame in Studio with the owner's OK.
 6. **Measure every episode.**
    - The owner's Facebook retention screenshots: % still watching at 0:03, 0:05 and the end.
    - Instagram skip rate and average watch from Metricool.
    - Targets: **≥60% at 0:05 and ≥35% at the end** (Ep 18's curve).
    - Log the numbers in the episode table notes and compare in the ~5 Dec review.
+
+### 6.1 Review of the two Facebook hits (30 Nov)
+
+Both are past 60k on Facebook. Frames are from the committed finals, 0–8 s at 4 fps.
+
+| | Ep 18 Belly Button | Ep 22 Tonsil Stones |
+|---|---|---|
+| Frame one | The stone, big and centred (about 30% of the frame); it reads instantly as "what is that?" | The mouth fills the frame, but the stone is a small white speck to one side |
+| First 6 s | Stays on the stone throughout. Each line escalates the same mystery: "can grow a stone" → "sit there for years" → "the black dot is **only the top**". The cross-section reveal lands at 6.2 s | Cuts at **2.5 s** to a man brushing his teeth, then a woman touching her throat. These are generic lifestyle stills, and the mirror shows a second man |
+| Line 2 | Raises a new question about the same object | Switches to "imagine…" set-up, which closes the hook |
+| Avg watch (Metricool) | 17 s of 24 s | 11 s of 24 s |
+| Retention at about 4 s | about 65% | about 25–30% |
+
+**Why people left early:**
+- **Ep 22:** the hook object was small, and at 2.5 s the video swapped it for relatable stock-style stills. To a scroller that looks like a different, duller video, and the curve falls exactly there.
+- **Ep 18:** it still lost about 40% by 5 s. Its first 4.5 s are one near-static image with a slow zoom. The yellow ring didn't arrive until 4.75 s and the reveal until 6.2 s.
+
+**New rules (add to §6, from Ep 23):**
+7. **Frame one:** the hook object is big (about 30% of the frame or more), centred and readable in under a second. No small specks.
+8. **Change by 1 s, then every 1.5 s until 6 s, on the same subject.** For example, a punch-in at about 0.6 s, the highlight ring at about 1 s, a label, then the reveal. Ep 18's ring belongs at 1 s, not 4.75 s.
+9. **Line 2 escalates the same mystery** ("…but that's only the top"). No "imagine…"/lifestyle set-up stills in the first 8 s. Relatable symptoms go after the reveal, or in the caption.
+10. **Pull the reveal earlier:** the first big visual change (cross-section, extraction, swish) lands by 3–4 s, not 6 s.
