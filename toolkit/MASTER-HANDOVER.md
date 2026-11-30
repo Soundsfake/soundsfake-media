@@ -210,7 +210,8 @@ shortener false, smartLinkData {ids: []}, descendants [], hasNotReadNotes false
 | 20 | Fifteen Fish in One Sea Cucumber | Published 28 Nov; YouTube tags added 28 Nov |
 | **21** | **Tongue-Eating Parasite: A Fish's New Tongue** | **Published 29 Nov 08:55** on all four (YouTube `lIgbyfnNsMg`, Instagram `DgUcxH1hYdY`, TikTok `7713514418633510177`, Facebook `1802666107704121`) |
 | **22** | **Tonsil Stones: What Falls Out** | **Published 29 Nov 16:00** on all four (YouTube `K0-N37G9Yv4`, Instagram `DgVNw4YBrk-`, TikTok `7713624763041664295`, Facebook `2003007627326707`); Metricool 446204538 / 446204604 / 446204629 |
-| **23** | **next build: Mon 30 Nov 15:30 = SPORT** | Waiting for GPT handoff 027. First episode in the 15:30 slot |
+| **23** | **Million-Dollar Basketball Shot** | **Scheduled Mon 30 Nov 15:30** on Instagram, TikTok and YouTube (Metricool 447671255, 447671373). **Facebook held back** by the owner until Ep 22 shows whether it passes 60k there. The FB short caption is in the Ep 23 posting notes. 13,638 credits |
+| **24** | **next build: Tue 1 Dec 15:30 = science** | Waiting for GPT handoff 029 |
 
 Full table: `production-v7.md` §0.
 
@@ -255,6 +256,10 @@ Fuller versions are in `production-v7.md` §10 and v8.3 §5.
     - so Eps 18–22 lost 5–7 yellow words each, and some word pairs split across captions;
     - the engine now ignores case and punctuation on both sides;
     - after any engine change, render a test frame and look at it.
+18. **Image edits default to 16:9:** set `aspect_ratio: 9:16` on every edit node *before* running it (add the node with `model_parameters`, then run). Two edits were wasted on 30 Nov.
+19. **Throws and other athletic actions:** a start frame taken *after* the release gives a limp follow-through. A wind-up start frame alone let Veo invent a two-handed jump shot and a second hoop. Pin both ends: a wind-up start + a follow-through end frame.
+20. **Check every person against the real one** (skin tone, age, build) in every shot, including small figures in wide shots. Ep 23's wide shot drew Calhoun as a white man; the owner spotted it.
+21. **Logos in AI stills:** generated arenas add NBA and team logos, banners and scoreboards. Blur them with a feathered mask, never dark boxes.
 17. **First seconds (30 Nov review of the 60k Facebook posts):** the hook object is big and centred in frame one, something changes by 1 s, line 2 escalates the same mystery, and there are no lifestyle set-up stills before 8 s. See v8.3 §6.1.
 16. **Retention (owner, 29 Nov):** watch-to-the-end drives views. Hold the moving hook for the first 6–8 s, no static stills in the first 10 s, and open a loop in line 1 with the payoff in the last 3 s. Full rules and the Ep 18 vs Ep 22 evidence are in v8.3 §6.
 
