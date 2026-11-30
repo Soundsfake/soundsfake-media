@@ -8,6 +8,11 @@ Written 29 Nov 2026, 15:00 UK, when production moved to a new chat. Read this fi
 - the engine's caption-emphasis bug is fixed in `toolkit/` (§9 lesson 15);
 - the Ep 18 re-upload's YouTube details were fixed (§7).
 
+**Updated 30 Nov, ~20:00 UK:**
+- the YouTube analysis of Ep 18/22 is in `claude/RV8-youtube-body-topics-30nov.md`;
+- a YouTube+TikTok-only tonsil remake ("This Came Out of His Throat") went out at 19:53/19:57 (§7);
+- judge it at 24 h and 72 h (§8).
+
 ---
 
 ## 0. Starter message for a new chat (owner pastes this)
@@ -211,6 +216,7 @@ shortener false, smartLinkData {ids: []}, descendants [], hasNotReadNotes false
 | **21** | **Tongue-Eating Parasite: A Fish's New Tongue** | **Published 29 Nov 08:55** on all four (YouTube `lIgbyfnNsMg`, Instagram `DgUcxH1hYdY`, TikTok `7713514418633510177`, Facebook `1802666107704121`) |
 | **22** | **Tonsil Stones: What Falls Out** | **Published 29 Nov 16:00** on all four (YouTube `K0-N37G9Yv4`, Instagram `DgVNw4YBrk-`, TikTok `7713624763041664295`, Facebook `2003007627326707`); Metricool 446204538 / 446204604 / 446204629 |
 | **23** | **Million-Dollar Basketball Shot** | **Published Mon 30 Nov 15:30** on Instagram (`DgXu5IAhnCR`), TikTok (`7713987632677555489`) and YouTube (`lcLxYGMdYaI`); **Facebook at 16:54** (`1153680980859560`, owner held it back, then said "post it now"). Metricool 447671255 / 447671373 / 448075984. 13,638 credits |
+| 22 remake | **This Came Out of His Throat (Tonsil Stone) 😳** (no Ep number; RV8 test) | **YouTube Mon 30 Nov 19:53** (`gQajGOoGA3k`) and **TikTok 19:57** (`7714056124760132897`); Metricool 448342999 / 448347774. Not on Instagram/Facebook. Cough → stone in palm → sniff/recoil opener, modelled on the big YouTube tonsil Shorts. About 10.5k credits including the rejected v2. Build `/home/claude/remake/ep22yt3/` |
 | **24** | **next build: Tue 1 Dec 15:30 = science** | Waiting for GPT handoff 029 |
 
 Full table: `production-v7.md` §0.
@@ -219,6 +225,7 @@ Full table: `production-v7.md` §0.
 
 ## 8. Open items / calendar
 
+- **Tonsil remake (RV8):** check YouTube `gQajGOoGA3k` at 24 h (Tue ~20:00) and 72 h. Pass = 300+ Shorts-feed views at 24 h and 1k+ at 72 h. If it passes, human-body topics get a person-led "it came out" + reaction opener on YouTube, and Ep 18 is remade the same way.
 - **~5 Dec: judge v8.3** against Eps 17–19 (targets in v8.3 §3).
   - Also compare YouTube search traffic for Eps 18–20 (untagged until 28 Nov) against Ep 21+ (tagged from upload), and the Facebook short-caption test.
   - **Caveat:** from Ep 23 the slot is 15:30, so posting time is a small second variable.
@@ -249,7 +256,7 @@ Fuller versions are in `production-v7.md` §10 and v8.3 §5.
 10. **Positive prompts:** never mention things that shouldn't appear (hands, tools, lights).
 11. **Dates:** check the actual date and weekday before naming the slot ("tomorrow" was wrong on 29 Nov).
 12. **Covers:** a single "story" image beats a split. Two lines, the stronger one in yellow.
-13. **Competitor videos:** YouTube and TikTok can't be opened from here; say so instead of guessing.
+13. **Competitor videos:** the built-in browser can open YouTube Shorts. Pause the `<video>` element by JS, set `currentTime`, then zoom-screenshot the player to see any second. Search with `/results?search_query=…&sp=EgIYAQ%253D%253D` and get views by `fetch('/watch?v=ID')` + regex `viewCount`. Check what the top videos on a topic actually show before redesigning one (RV8).
 14. **Journal sites** (PLOS, PMC, figshare) are blocked: redraw figures as labelled ILLUSTRATION.
 15. **Caption emphasis:**
     - before 29 Nov, `emph` and `GLUE` entries written with punctuation or capitals ("stone.", "Carapus") never matched;
@@ -261,6 +268,7 @@ Fuller versions are in `production-v7.md` §10 and v8.3 §5.
 20. **Check every person against the real one** (skin tone, age, build) in every shot, including small figures in wide shots. Ep 23's wide shot drew Calhoun as a white man; the owner spotted it.
 21. **Logos in AI stills:** generated arenas add NBA and team logos, banners and scoreboards. Blur them with a feathered mask, never dark boxes.
 17. **First seconds (30 Nov review of the 60k Facebook posts):** the hook object is big and centred in frame one, something changes by 1 s, line 2 escalates the same mystery, and there are no lifestyle set-up stills before 8 s. See v8.3 §6.1.
+22. **Don't strip the human and visceral parts to please YouTube (30 Nov):** the diagram-only tonsil remake was "really uninteresting". The big YouTube tonsil Shorts lead with a person, the thing coming out, a disgusted reaction and the smell.
 16. **Retention (owner, 29 Nov):** watch-to-the-end drives views. Hold the moving hook for the first 6–8 s, no static stills in the first 10 s, and open a loop in line 1 with the payoff in the last 3 s. Full rules and the Ep 18 vs Ep 22 evidence are in v8.3 §6.
 
 ---
