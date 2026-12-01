@@ -8,6 +8,8 @@ Written 29 Nov 2026, 15:00 UK, when production moved to a new chat. Read this fi
 - the engine's caption-emphasis bug is fixed in `toolkit/` (§9 lesson 15);
 - the Ep 18 re-upload's YouTube details were fixed (§7).
 
+**Updated 1 Dec, 19:00 UK: slot back to 16:00 UK from Wed 2 Dec (owner).**
+
 **Updated 1 Dec, ~19:00 UK: READ `claude/RV9-restore-what-worked-1dec.md` FIRST.** Person-first openers (30 Nov–1 Dec) failed: Ep 24 got 12.5% YouTube stayed-to-watch. The restored rules (object-first frame one, a "your" line 1, one cut for all platforms) override anything below that conflicts.
 
 **Updated 30 Nov, ~20:00 UK:**
@@ -82,9 +84,9 @@ Written 29 Nov 2026, 15:00 UK, when production moved to a new chat. Read this fi
 3. **Budget:** **up to 12,000 credits per video** when it adds value. Don't spend it if it isn't needed. Make new footage; reuse footage only as a last resort. Ask only if a build would go over 12k.
 4. **Files:** never ask the owner to fetch or send files. Build everything yourself; redraw figures in code where sites are blocked.
 5. **Credentials:** never enter credentials. Don't change account settings unasked.
-6. **"Post it":** usually means **schedule for the normal slot** (**15:30 UK from 30 Nov**; 16:00 before), not publish now. Exception: if they say "post it now", schedule about 4 minutes ahead.
+6. **"Post it":** usually means **schedule for the normal slot** (**16:00 UK from 2 Dec**; 15:30 on 30 Nov–1 Dec), not publish now. Exception: if they say "post it now", schedule about 4 minutes ahead.
 7. **Schedule:**
-   - **one episode a day at 15:30 UK from Mon 30 Nov** (owner, 29 Nov 15:41; it was 16:00 from 22 to 29 Nov);
+   - **one episode a day at 16:00 UK from Wed 2 Dec** (owner, 1 Dec 18:59: "Go back to posting at 4pm". It was 15:30 on 30 Nov–1 Dec, 16:00 from 22 to 29 Nov);
    - **sport Mon/Wed/Fri, science Tue/Thu/Sat/Sun**;
    - **episode numbers must air in order**: if the owner wants a later one sooner, swap the numbers (free re-render with `EP=N`) and update the queued posts.
 8. **Every post fully optimised** per v8.3 §4. Never drop a step that works.
@@ -221,7 +223,7 @@ shortener false, smartLinkData {ids: []}, descendants [], hasNotReadNotes false
 | **23** | **Million-Dollar Basketball Shot** | **Published Mon 30 Nov 15:30** on Instagram (`DgXu5IAhnCR`), TikTok (`7713987632677555489`) and YouTube (`lcLxYGMdYaI`); **Facebook at 16:54** (`1153680980859560`, owner held it back, then said "post it now"). Metricool 447671255 / 447671373 / 448075984. 13,638 credits |
 | 22 remake | **This Came Out of His Throat (Tonsil Stone) 😳** (no Ep number; RV8 test) | **YouTube Mon 30 Nov 19:53** (`gQajGOoGA3k`) and **TikTok 19:57** (`7714056124760132897`); Metricool 448342999 / 448347774. Not on Instagram/Facebook. Cough → stone in palm → sniff/recoil opener, modelled on the big YouTube tonsil Shorts. About 10.5k credits including the rejected v2. Build `/home/claude/remake/ep22yt3/` |
 | **24** | **Tooth Growing Inside a Nose** (handoff 029) | **Scheduled Tue 1 Dec 15:30** on all four, one cut (nothing graphic). Metricool 448964445 (IG+TT) / 448964460 (YT) / 448964481 (FB). About 6,900 credits. Opens on a person + X-ray scan reveal. Build `toolkit/builds/ep24/` |
-| **25** | **next build: Wed 2 Dec 15:30 = sport** | Waiting for GPT handoff 030 |
+| **25** | **next build: Wed 2 Dec 16:00 = sport** | Waiting for GPT handoff 030 (new topics after GPT's own review) |
 
 Full table: `production-v7.md` §0.
 
@@ -229,7 +231,7 @@ Full table: `production-v7.md` §0.
 
 ## 8. Open items / calendar
 
-- **Tonsil remake (RV8):** check YouTube `gQajGOoGA3k` at 24 h (Tue ~20:00) and 72 h. Pass = 300+ Shorts-feed views at 24 h and 1k+ at 72 h. If it passes, human-body topics get a person-led "it came out" + reaction opener on YouTube, and Ep 18 is remade the same way.
+- **Tonsil remake (RV8): failed** (27 YouTube views at 23 h, 45.8% stayed). Person-led openers are dropped (RV9). Owner, 1 Dec: no Ep 24 rebuild; GPT is working on new topics after its own review.
 - **~5 Dec: judge v8.3** against Eps 17–19 (targets in v8.3 §3).
   - Also compare YouTube search traffic for Eps 18–20 (untagged until 28 Nov) against Ep 21+ (tagged from upload), and the Facebook short-caption test.
   - **Caveat:** from Ep 23 the slot is 15:30, so posting time is a small second variable.
