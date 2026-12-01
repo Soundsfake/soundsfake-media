@@ -8,6 +8,8 @@ Written 29 Nov 2026, 15:00 UK, when production moved to a new chat. Read this fi
 - the engine's caption-emphasis bug is fixed in `toolkit/` (§9 lesson 15);
 - the Ep 18 re-upload's YouTube details were fixed (§7).
 
+**Updated 1 Dec, ~19:00 UK: READ `claude/RV9-restore-what-worked-1dec.md` FIRST.** Person-first openers (30 Nov–1 Dec) failed: Ep 24 got 12.5% YouTube stayed-to-watch. The restored rules (object-first frame one, a "your" line 1, one cut for all platforms) override anything below that conflicts.
+
 **Updated 30 Nov, ~20:00 UK:**
 - the YouTube analysis of Ep 18/22 is in `claude/RV8-youtube-body-topics-30nov.md`;
 - a YouTube+TikTok-only tonsil remake ("This Came Out of His Throat") went out at 19:53/19:57 (§7);
@@ -49,6 +51,7 @@ Written 29 Nov 2026, 15:00 UK, when production moved to a new chat. Read this fi
 
 ## 2. Project docs: what governs what (highest first)
 
+0. **`claude/RV9-restore-what-worked-1dec.md`**: the restored rules (1 Dec). These override v8.3 where they conflict.
 1. **`claude/production-v8.3.md`**: the current spec.
    - §0 process;
    - §2 v8.3 changes: photoreal, the "inside your body" strand, YouTube-safe opening, Facebook short caption, sport = YouTube engine, 12k cap;
@@ -98,7 +101,7 @@ Written 29 Nov 2026, 15:00 UK, when production moved to a new chat. Read this fi
     - "FOLLOW FOR EPISODE N+1" pill on the payoff;
     - source card with RECONSTRUCTION/ILLUSTRATION;
     - the cover is **only** the custom thumbnail: no end cover frame (owner, 30 Nov: it hurts retention).
-12. **Graphic or medical topics:** a separate **YouTube-safe cut** (clean first second, shorter graphic close-up, clean YouTube cover).
+12. **One cut for all four platforms** (RV9, 1 Dec). No YouTube-safe cuts and no YouTube-only remakes: they gained nothing (Ep 22's YouTube cut got 52 views, the remake 27).
 13. **Commits to the media repo:**
     - commit as `git -c user.name="Sounds Fake" -c user.email="noreply@soundsfake.invalid"`;
     - push with `git -c push.negotiate=true push`;
@@ -269,7 +272,8 @@ Fuller versions are in `production-v7.md` §10 and v8.3 §5.
 20. **Check every person against the real one** (skin tone, age, build) in every shot, including small figures in wide shots. Ep 23's wide shot drew Calhoun as a white man; the owner spotted it.
 21. **Logos in AI stills:** generated arenas add NBA and team logos, banners and scoreboards. Blur them with a feathered mask, never dark boxes.
 17. **First seconds (30 Nov review of the 60k Facebook posts):** the hook object is big and centred in frame one, something changes by 1 s, line 2 escalates the same mystery, and there are no lifestyle set-up stills before 8 s. See v8.3 §6.1.
-22. **Don't strip the human and visceral parts to please YouTube (30 Nov):** the diagram-only tonsil remake was "really uninteresting". The big YouTube tonsil Shorts lead with a person, the thing coming out, a disgusted reaction and the smell.
+22. **Frame one is the object, never a person (RV9, 1 Dec; replaces the 30 Nov "lead with a person" idea).** Person-first openers gave YouTube stayed 45.8% (tonsil remake) and 12.5% (Ep 24). The winners opened on the weird thing itself, big and moving: the mite on the eyelash (70%), the fish tail in the sea cucumber (67%), the plug in the navel (Facebook 37% to the end). Big doctor channels can lead with a face because viewers know them; an unknown AI man reads as an ad. Keep the visceral payoff (the thing coming out) at the end, and don't make diagram-only videos either.
+23. **Line 1 speaks to the viewer** ("Your belly button can grow a stone") or gives an absurd number. Never "This man…" or "He…".
 16. **Retention (owner, 29 Nov):** watch-to-the-end drives views. Hold the moving hook for the first 6–8 s, no static stills in the first 10 s, and open a loop in line 1 with the payoff in the last 3 s. Full rules and the Ep 18 vs Ep 22 evidence are in v8.3 §6.
 
 ---
