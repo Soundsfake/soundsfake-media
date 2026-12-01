@@ -217,7 +217,8 @@ shortener false, smartLinkData {ids: []}, descendants [], hasNotReadNotes false
 | **22** | **Tonsil Stones: What Falls Out** | **Published 29 Nov 16:00** on all four (YouTube `K0-N37G9Yv4`, Instagram `DgVNw4YBrk-`, TikTok `7713624763041664295`, Facebook `2003007627326707`); Metricool 446204538 / 446204604 / 446204629 |
 | **23** | **Million-Dollar Basketball Shot** | **Published Mon 30 Nov 15:30** on Instagram (`DgXu5IAhnCR`), TikTok (`7713987632677555489`) and YouTube (`lcLxYGMdYaI`); **Facebook at 16:54** (`1153680980859560`, owner held it back, then said "post it now"). Metricool 447671255 / 447671373 / 448075984. 13,638 credits |
 | 22 remake | **This Came Out of His Throat (Tonsil Stone) 😳** (no Ep number; RV8 test) | **YouTube Mon 30 Nov 19:53** (`gQajGOoGA3k`) and **TikTok 19:57** (`7714056124760132897`); Metricool 448342999 / 448347774. Not on Instagram/Facebook. Cough → stone in palm → sniff/recoil opener, modelled on the big YouTube tonsil Shorts. About 10.5k credits including the rejected v2. Build `/home/claude/remake/ep22yt3/` |
-| **24** | **next build: Tue 1 Dec 15:30 = science** | Waiting for GPT handoff 029 |
+| **24** | **Tooth Growing Inside a Nose** (handoff 029) | **Scheduled Tue 1 Dec 15:30** on all four, one cut (nothing graphic). Metricool 448964445 (IG+TT) / 448964460 (YT) / 448964481 (FB). About 6,900 credits. Opens on a person + X-ray scan reveal. Build `toolkit/builds/ep24/` |
+| **25** | **next build: Wed 2 Dec 15:30 = sport** | Waiting for GPT handoff 030 |
 
 Full table: `production-v7.md` §0.
 
