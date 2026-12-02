@@ -17,4 +17,4 @@ done
 command -v ffmpeg >/dev/null || { apt-get update -qq && apt-get install -y -qq ffmpeg; }
 python3 -c "import numpy, PIL" 2>/dev/null || pip install --break-system-packages -q numpy pillow
 python3 -c "import sys; sys.path.insert(0,'$R/engine'); import sf_engine as E; print('engine OK', E.W, E.H, E.FPS)"
-echo "Workspace ready at $R. Start a new episode by copying $R/eptl/build.py (newest template) into $R/epN/."
+echo "Workspace ready at $R. Start a new episode from toolkit/builds/ep27/build.py (newest template; see MASTER-HANDOVER section 12) in $R/epN/."
