@@ -1,0 +1,16 @@
+from gen import build
+build(dict(dir='ep31', out='ep31_v1.mp4', ep=31,
+  keep_before={7:0.16, 28:0.16, 43:0.2, 49:0.1, 54:0.12},
+  shots=[dict(w=0, clip='v1.mp4', **{'in':1.5,'out':3.4}, z0=1.0, z1=1.1, punch=False),
+         dict(w=7, clip='v2.mp4', **{'in':0.0,'out':6.0}, z0=1.05, z1=1.2),
+         dict(w=28, still='i2.png', s0=1.15, s1=1.35, c0=(0.5,0.5), c1=(0.5,0.45)),
+         dict(w=43, clip='v3.mp4', **{'in':0.0,'out':3.2}, z0=1.0, z1=1.08),
+         dict(w=49, clip='v3.mp4', **{'in':3.2,'out':6.0}, z0=1.05, z1=1.12),
+         dict(w=54, clip='v1.mp4', **{'in':0.6,'out':4.6}, z0=1.0, z1=1.1)],
+  pills=[(0,'YOUR SPIT DID THIS','RED'),(7,'IT GROWS UNDER YOUR TONGUE','BLK'),(16,'LAYER BY LAYER','YEL'),(22,'UNTIL IT BLOCKS IT','RED'),
+         (28,'YOUR GLAND SWELLS UP','RED'),(43,'THE TRICK?','YEL'),(45,'SUCK A LEMON','YEL'),(49,'SOUR = FLOOD OF SPIT','BLK'),(54,'...AND OUT IT POPS','GRN')],
+  emph={'spit','stone.','tongue...','layer,','pearl...','completely.','swells','balloon.','lemon.','sour','flood','whole','out.'},
+  glue={('a','stone.'),('your','tongue...'),('a','pearl...'),('a','balloon.'),('a','lemon.'),('stone','out.'),('like','this.')},
+  sfx=[('sfx_slurp.mp3',('w',45,0.0),-14),('sfx_pop.mp3',('w',54,0.9),-12)],
+  card=('NHS · Cleveland Clinic','RECONSTRUCTION · see a GP if it hurts','REAL CONDITION'), card_w=49,
+  follow='FOLLOW FOR EPISODE 32', follow_w=54))
