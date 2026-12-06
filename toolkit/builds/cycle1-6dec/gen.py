@@ -56,7 +56,7 @@ def build(cfg):
         ovs.append(E.Overlay(img, t0, t1, E.W / 2, cfg.get('pill_y', 300), pop=(k > 0), fade=0.08))
     ovs.append(E.Overlay(E.pill_img('DETAILS IN CAPTION', size=58, arrow=True), 0.25, 6.0, E.W / 2, 1640, pop=True, fade=0.15))
     if cfg.get('ep'):
-        tag = E.pill_img(f"EP. {cfg['ep']}", size=44, fg=(0, 0, 0), bg=(*YEL, 235), pad=(22, 10), weight=850)
+        tag = E.pill_img(cfg['ep'] if isinstance(cfg['ep'], str) else f"EP. {cfg['ep']}", size=44, fg=(0, 0, 0), bg=(*YEL, 235), pad=(22, 10), weight=850)
         ovs.append(E.Overlay(tag, 0.25, DUR + 1, 60 + tag.width / 2, 170, pop=True, fade=0.12))
     l1, l2, pt = cfg['card']
     ovs.append(E.Overlay(E.source_card([l1, l2], pill_text=pt), S(cfg['card_w']), DUR + 1, E.W / 2, 1620, pop=True, fade=0))
