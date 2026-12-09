@@ -1,0 +1,17 @@
+from gen import build
+build(dict(dir='yt34', out='yt34_v1.mp4', ep='YT34',
+  keep_before={9:0.14, 18:0.14, 34:0.16, 40:0.14},
+  shots=[dict(w=0, clip='v2.mp4', **{'in':0.0,'out':2.5}, z0=1.15, z1=1.3, punch=False),
+         dict(w=6, clip='v1.mp4', **{'in':0.9,'out':2.6}, z0=1.05, z1=1.15),
+         dict(w=9, clip='v3.mp4', **{'in':0.0,'out':6.0}, z0=1.05, z1=1.25),
+         dict(w=18, clip='v2.mp4', **{'in':2.5,'out':6.0}, z0=1.25, z1=1.45),
+         dict(w=32, still='i1.png', s0=1.1, s1=1.25, c0=(.45,.65), c1=(.45,.7)),
+         dict(w=34, clip='v1.mp4', **{'in':0.9,'out':3.0}, z0=1.0, z1=1.1),
+         dict(w=40, clip='v1.mp4', **{'in':3.0,'out':6.0}, z0=1.15, z1=1.3)],
+  pills=[(0,'FULL OF BABIES','RED'),(6,'NOT ITS OWN','BLK'),(9,'A WASP DID THIS','RED'),(14,'UP TO 80 EGGS','YEL'),
+         (18,'EATEN FROM INSIDE','RED'),(25,'THEN THEY BURST OUT','RED'),(34,'AND THE CATERPILLAR?','YEL'),(38,"IT DOESN'T DIE",'BLK'),(40,'IT GUARDS THEM','GRN')],
+  emph={'babies.','own.','wasp','eighty','inside...','burst','cocoons.','die.','guard','head'},
+  glue={('its','own.'),('the','inside...')},
+  sfx=[('sfx_squirm.mp3',('w',25,0.0),-16)],
+  card=('Grosman et al. · PLoS ONE 2008','RECONSTRUCTION · wasp: Glyptapanteles','REAL SCIENCE'), card_w=40,
+  follow='FOLLOW FOR YT35', follow_w=52))

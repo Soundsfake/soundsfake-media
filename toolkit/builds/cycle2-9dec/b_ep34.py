@@ -1,0 +1,18 @@
+from gen import build
+build(dict(dir='ep34', out='ep34_v1.mp4', ep=34,
+  keep_before={11:0.16, 25:0.16, 39:0.14, 42:0.16, 46:0.12},
+  shots=[dict(w=0, clip='v1.mp4', **{'in':1.6,'out':2.7}, z0=1.15, z1=1.28, punch=False),
+         dict(w=7, clip='v1.mp4', **{'in':0.0,'out':1.4}, z0=1.05, z1=1.15),
+         dict(w=11, clip='v1.mp4', **{'in':0.6,'out':2.6}, z0=1.35, z1=1.55),
+         dict(w=23, clip='v1.mp4', **{'in':1.4,'out':2.7}, z0=1.6, z1=1.75),
+         dict(w=31, still='i4.png', s0=1.0, s1=1.12, c0=(.5,.45), c1=(.5,.4)),
+         dict(w=39, still='i1.png', s0=1.15, s1=1.3, c0=(.45,.4), c1=(.5,.35)),
+         dict(w=42, clip='v1.mp4', **{'in':1.9,'out':2.7}, z0=1.2, z1=1.3),
+         dict(w=46, clip='v2.mp4', **{'in':0.8,'out':6.0}, z0=1.15, z1=1.3)],
+  pills=[(0,'NOT DIRT','RED'),(7,'NOT BLACKHEADS EITHER','BLK'),(11,'SQUEEZE ONE...','YEL'),(23,'LIKE TOOTHPASTE','RED'),
+         (25,'SEBACEOUS FILAMENT','YEL'),(29,'A TINY OIL TUBE','BLK'),(39,'EVERYONE HAS THEM','YEL'),(42,'SQUEEZE THEM ALL OUT','RED'),(47,'WITHIN A MONTH...','GRN')],
+  emph={'dirt...','blackheads.','thread','toothpaste.','filament,','tube','oil','Everyone','month,','back','up.'},
+  glue={('the','pore,'),('right','back'),('back','up.')},
+  sfx=[('sfx_squirm.mp3',('w',11,0.3),-16),('sfx_pop.mp3',('w',24,0.0),-14)],
+  card=('Cleveland Clinic · Healthline','RECONSTRUCTION · squeezing can scar','REAL BIOLOGY'), card_w=46,
+  follow='FOLLOW FOR EPISODE 35', follow_w=54))

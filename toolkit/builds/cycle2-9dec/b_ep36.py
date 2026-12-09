@@ -1,0 +1,16 @@
+from gen import build
+build(dict(dir='ep36', out='ep36_v1.mp4', ep=36,
+  keep_before={11:0.14, 26:0.16, 32:0.16, 42:0.12},
+  shots=[dict(w=0, clip='v2.mp4', **{'in':0.0,'out':3.0}, z0=1.15, z1=1.3, punch=False),
+         dict(w=11, clip='v2.mp4', **{'in':3.0,'out':6.0}, z0=1.3, z1=1.45),
+         dict(w=19, clip='v3.mp4', **{'in':0.0,'out':0.7}, z0=1.0, z1=1.15),
+         dict(w=26, clip='v2.mp4', **{'in':0.5,'out':2.5}, z0=1.4, z1=1.55),
+         dict(w=32, clip='v1.mp4', **{'in':0.0,'out':2.4}, z0=1.2, z1=1.35),
+         dict(w=42, clip='v1.mp4', **{'in':3.4,'out':6.0}, z0=1.25, z1=1.45)],
+  pills=[(0,"IT WON'T POP",'RED'),(6,"IT'S NOT A SPOT",'BLK'),(11,'A BALL OF DEAD SKIN','YEL'),(19,'TRAPPED LIKE A PEARL','BLK'),
+         (26,'SQUEEZING = DEEPER','RED'),(32,'THE FIX?','YEL'),(35,'ONE TINY NICK','BLK'),(42,'...POP','GRN')],
+  emph={"pop,",'spot.','dead','pearl.','deeper.','dermatologist','needle...','pearl','pops','out.'},
+  glue={('a','spot.'),('a','pearl.'),('straight','out.')},
+  sfx=[('sfx_pop.mp3',('w',46,0.0),-11)],
+  card=('NHS · AAD','RECONSTRUCTION · never use a needle yourself','REAL CONDITION: MILIA'), card_w=42,
+  follow='FOLLOW FOR EPISODE 37', follow_w=48))

@@ -1,0 +1,17 @@
+from gen import build
+build(dict(dir='ep35', out='ep35_v1.mp4', ep=35,
+  keep_before={12:0.14, 29:0.14, 38:0.16, 45:0.12, 50:0.12},
+  shots=[dict(w=0, clip='v1.mp4', **{'in':0.0,'out':3.0}, z0=1.2, z1=1.4, punch=False),
+         dict(w=7, clip='v1.mp4', **{'in':3.0,'out':6.0}, z0=1.45, z1=1.7),
+         dict(w=12, clip='v3.mp4', **{'in':0.0,'out':3.2}, z0=1.05, z1=1.2),
+         dict(w=21, clip='v3.mp4', **{'in':3.0,'out':6.0}, z0=1.2, z1=1.4),
+         dict(w=29, clip='v1.mp4', **{'in':1.0,'out':4.0}, z0=1.0, z1=1.12),
+         dict(w=38, still='i3.png', s0=1.0, s1=1.15, c0=(.5,.45), c1=(.6,.4)),
+         dict(w=45, clip='v2.mp4', **{'in':0.0,'out':4.6}, z0=1.1, z1=1.3)],
+  pills=[(0,'A TICK IN YOUR EAR','RED'),(7,'FOR DAYS','BLK'),(12,'IT BITES IN','RED'),(21,'DRINKING YOUR BLOOD','RED'),
+         (29,'JUST AN ITCH...','YEL'),(35,'...OR SCRATCHING','BLK'),(38,'THEN A DOCTOR...','YEL'),(45,'GRABS THE HEAD','RED'),(50,'OUT IT COMES. WHOLE.','GRN')],
+  emph={'tick','ear...','days.','bites','blood,','bigger.','itch,','scratching.','tweezers...','head...','whole.'},
+  glue={('your','ear...'),('for','days.'),('the','head...'),('out','whole.')},
+  sfx=[('sfx_squirm.mp3',('w',12,0.0),-16),('sfx_pop.mp3',('w',53,0.2),-12)],
+  card=('NHS · case reports (PMC)','RECONSTRUCTION · see a GP, never dig','REAL CASES'), card_w=50,
+  follow='FOLLOW FOR EPISODE 36', follow_w=54))
