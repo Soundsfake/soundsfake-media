@@ -1,0 +1,17 @@
+from gen import build
+build(dict(dir='ep39', out='ep39_v1.mp4', ep=39,
+  keep_before={9:0.14, 18:0.16, 26:0.16, 43:0.16},
+  shots=[dict(w=0, clip='v1.mp4', **{'in':0.0,'out':1.0}, z0=1.15, z1=1.3, punch=False),
+         dict(w=9, clip='v2.mp4', **{'in':0.0,'out':3.0}, z0=1.0, z1=1.1),
+         dict(w=18, clip='v2.mp4', **{'in':3.0,'out':6.0}, z0=1.1, z1=1.25),
+         dict(w=26, clip='v1.mp4', **{'in':2.0,'out':2.9}, z0=1.3, z1=1.45),
+         dict(w=33, still='i2.png', s0=1.05, s1=1.2, c0=(.5,.5), c1=(.5,.48)),
+         dict(w=43, clip='v3.mp4', **{'in':0.0,'out':1.4}, z0=1.1, z1=1.2),
+         dict(w=50, clip='v3.mp4', **{'in':1.4,'out':3.0}, z0=1.2, z1=1.35)],
+  pills=[(0,'NOT FAT','RED'),(9,'A SAC OF DEAD SKIN','YEL'),(18,'SMELLS LIKE OLD FEET','RED'),(26,'SQUEEZE IT...','BLK'),
+         (33,'THE SAC STAYS','RED'),(43,'ONE TINY CUT','YEL'),(50,'WHOLE SAC OUT','GRN')],
+  emph={'fat.','sac...','cheesy','feet.','cheese','stays,','again.','cut...','whole','piece.'},
+  glue={('old','feet.'),('one','piece.')},
+  sfx=[('sfx_squirm.mp3',('w',0,0.1),-18),('sfx_pop.mp3',('w',51,0.0),-12)],
+  card=('NHS · AAFP · DermNet NZ',"RECONSTRUCTION · don't squeeze cysts",'REAL CONDITION'), card_w=43,
+  follow='FOLLOW FOR EPISODE 40', follow_w=55))

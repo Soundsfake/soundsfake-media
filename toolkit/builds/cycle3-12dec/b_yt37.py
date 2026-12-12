@@ -1,0 +1,15 @@
+from gen import build
+build(dict(dir='yt37', out='yt37_v1.mp4', ep='YT37',
+  keep_before={6:0.14, 19:0.16, 26:0.16, 45:0.16},
+  shots=[dict(w=0, clip='v1.mp4', **{'in':2.5,'out':6.0}, z0=1.1, z1=1.2, punch=False),
+         dict(w=6, clip='v2.mp4', **{'in':0.0,'out':6.0}, z0=1.05, z1=1.2),
+         dict(w=19, clip='v1.mp4', **{'in':0.0,'out':2.5}, z0=1.0, z1=1.08),
+         dict(w=26, clip='v1.mp4', **{'in':2.5,'out':6.0}, z0=1.25, z1=1.4),
+         dict(w=45, still='i3.png', s0=1.1, s1=1.5, c0=(.55,.55), c1=(.61,.54))],
+  pills=[(0,'ZOMBIE COCKROACH','RED'),(6,'2 STINGS','BLK'),(10,'ONE IN THE BRAIN','RED'),(19,"IT DOESN'T RUN",'YEL'),
+         (26,'LED ON A LEASH','GRN'),(45,'AN EGG ON ITS LEG','YEL'),(53,'EATEN ALIVE','RED')],
+  emph={'zombies.','twice...','brain.','run.','fight.','antenna','leash,','egg','alive.'},
+  glue={('its','brain.'),('it','alive.')},
+  sfx=[('sfx_squirm.mp3',('w',55,0.0),-16)],
+  card=('Libersat lab · Ben-Gurion University','RECONSTRUCTION · emerald jewel wasp','REAL SCIENCE'), card_w=45,
+  follow='FOLLOW FOR YT38', follow_w=55))

@@ -1,0 +1,18 @@
+from gen import build
+build(dict(dir='ep38', out='ep38_v1.mp4', ep=38,
+  keep_before={7:0.16, 19:0.14, 26:0.14, 41:0.16, 49:0.12},
+  shots=[dict(w=0, clip='v1.mp4', **{'in':0.0,'out':3.0}, z0=1.15, z1=1.3, punch=False),
+         dict(w=7, clip='v2.mp4', **{'in':0.0,'out':3.0}, z0=1.05, z1=1.15),
+         dict(w=15, clip='v2.mp4', **{'in':3.0,'out':6.0}, z0=1.25, z1=1.4),
+         dict(w=19, clip='v3.mp4', **{'in':0.0,'out':3.0}, z0=1.0, z1=1.1),
+         dict(w=26, clip='v3.mp4', **{'in':3.0,'out':6.0}, z0=1.1, z1=1.2),
+         dict(w=32, clip='v1.mp4', **{'in':3.0,'out':6.0}, z0=1.35, z1=1.55),
+         dict(w=41, clip='v4.mp4', **{'in':0.0,'out':0.9}, z0=1.1, z1=1.15),
+         dict(w=49, clip='v4.mp4', **{'in':0.9,'out':4.5}, z0=1.15, z1=1.3)],
+  pills=[(0,"IT'S BREATHING",'RED'),(7,'EGGS ON A MOSQUITO','YEL'),(19,'A MAGGOT UNDER HIS SKIN','RED'),(26,'GROWING FOR WEEKS','BLK'),
+         (32,'ITS BREATHING TUBE','YEL'),(41,'SMOTHER THE HOLE','BLK'),(49,'...OUT IT COMES','GRN')],
+  emph={'breathing.','mosquito...','bit','maggot','skin.','weeks','tube','jelly...','air,','out.'},
+  glue={('his','skin.'),('it','out.')},
+  sfx=[('sfx_squirm.mp3',('w',19,0.2),-16),('sfx_pop.mp3',('w',57,0.0),-12)],
+  card=('BMJ Case Reports · human botfly','RECONSTRUCTION · never squeeze it out','REAL CASES'), card_w=49,
+  follow='FOLLOW FOR EPISODE 39', follow_w=56))
