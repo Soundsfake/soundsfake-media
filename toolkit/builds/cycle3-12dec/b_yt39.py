@@ -1,0 +1,18 @@
+from gen import build
+build(dict(dir='yt39', out='yt39_v1.mp4', ep='YT39',
+  keep_before={10:0.14, 27:0.16, 36:0.16, 48:0.14},
+  shots=[dict(w=0, clip='v1c.mp4', **{'in':0.0,'out':2.6}, z0=1.05, z1=1.15, punch=False),
+         dict(w=7, clip='v1c.mp4', **{'in':2.6,'out':5.0}, z0=1.25, z1=1.4),
+         dict(w=10, clip='v2c.mp4', **{'in':0.0,'out':2.8}, z0=1.05, z1=1.15),
+         dict(w=17, clip='v2c.mp4', **{'in':4.0,'out':6.0}, z0=1.15, z1=1.25),
+         dict(w=21, clip='v3.mp4', **{'in':0.0,'out':2.0}, z0=1.15, z1=1.25),
+         dict(w=27, clip='v3.mp4', **{'in':2.0,'out':6.0}, z0=1.3, z1=1.45),
+         dict(w=36, clip='v1c.mp4', **{'in':3.0,'out':6.0}, z0=1.1, z1=1.3),
+         dict(w=48, still='i4.png', s0=1.3, s1=1.1, c0=(.6,.35), c1=(.55,.45))],
+  pills=[(0,'ZOMBIE ANT','RED'),(7,'THE FUNGUS STEERS','BLK'),(10,'LEAVES THE NEST','YEL'),(21,'BITES A LEAF','YEL'),
+         (29,'JAWS LOCKED','RED'),(36,'IT BURSTS OUT','RED'),(48,'SPORE RAIN','GRN')],
+  emph={'ant...','steering.','nest,','bite','lock,','dies','bursts','head...','spores'},
+  glue={('this','ant...')},
+  sfx=[('sfx_squirm.mp3',('w',39,0.0),-16)],
+  card=('National Geographic · Penn State (Hughes lab)','RECONSTRUCTION · Ophiocordyceps fungus','REAL SCIENCE'), card_w=48,
+  follow='FOLLOW FOR YT40', follow_w=52))

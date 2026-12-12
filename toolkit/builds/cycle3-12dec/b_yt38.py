@@ -1,0 +1,18 @@
+from gen import build
+build(dict(dir='yt38', out='yt38_v1.mp4', ep='YT38',
+  keep_before={7:0.14, 22:0.16, 36:0.16, 51:0.14},
+  shots=[dict(w=0, clip='v1.mp4', **{'in':0.0,'out':2.6}, z0=1.15, z1=1.25, punch=False),
+         dict(w=7, clip='v1.mp4', **{'in':2.6,'out':4.6}, z0=1.4, z1=1.6),
+         dict(w=17, clip='v1.mp4', **{'in':4.6,'out':6.0}, z0=1.1, z1=1.2),
+         dict(w=22, clip='v2.mp4', **{'in':0.0,'out':3.5}, z0=1.15, z1=1.3),
+         dict(w=31, clip='v2.mp4', **{'in':3.5,'out':6.0}, z0=1.3, z1=1.4),
+         dict(w=36, clip='v3.mp4', **{'in':0.6,'out':4.4}, z0=1.15, z1=1.3),
+         dict(w=44, still='i3.png', s0=1.3, s1=1.55, c0=(.45,.35), c1=(.45,.38)),
+         dict(w=51, still='i4.png', s0=1.15, s1=1.35, c0=(.5,.6), c1=(.55,.6))],
+  pills=[(0,'ZOMBIE SNAIL','RED'),(7,'A PARASITIC WORM','BLK'),(17,'PULSING','GRN'),(22,'DRAGGED INTO THE SUN','YEL'),
+         (36,'BIRD BAIT','RED'),(44,'WORMS GROW INSIDE','BLK'),(51,'EGGS IN BIRD POO','YEL')],
+  emph={'worms.','stalks,','caterpillars.','sunlight,','rips','bird...','poops','eat.'},
+  glue={('of','worms.')},
+  sfx=[('sfx_squirm.mp3',('w',17,0.0),-17)],
+  card=('Live Science · IFLScience','RECONSTRUCTION · green-banded broodsac','REAL SCIENCE'), card_w=51,
+  follow='FOLLOW FOR YT39', follow_w=58))
