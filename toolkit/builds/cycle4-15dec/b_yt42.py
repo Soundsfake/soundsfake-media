@@ -1,0 +1,16 @@
+from gen import build
+build(dict(dir='yt42', out='yt42_v1.mp4', ep='YT42',
+  keep_before={9:0.14, 15:0.14, 27:0.16, 41:0.16},
+  shots=[dict(w=0, clip='v1b.mp4', **{'in':0.0,'out':3.0}, z0=1.0, z1=1.1, punch=False),
+         dict(w=9, clip='v1.mp4', **{'in':0.0,'out':1.6}, z0=1.15, z1=1.25),
+         dict(w=15, clip='v1b.mp4', **{'in':3.0,'out':6.0}, z0=1.08, z1=1.15),
+         dict(w=24, clip='v1b.mp4', **{'in':1.0,'out':2.6}, z0=1.2, z1=1.3),
+         dict(w=27, clip='v2.mp4', **{'in':0.0,'out':6.0}, z0=1.25, z1=1.4),
+         dict(w=37, clip='v3.mp4', **{'in':0.0,'out':1.3}, z0=1.2, z1=1.3),
+         dict(w=41, clip='v3.mp4', **{'in':1.3,'out':6.0}, z0=1.05, z1=1.12)],
+  pills=[(0,'SHOT IN THE FACE','RED'),(9,'UPPER BEAK: GONE','BLK'),(15,"COULDN'T EAT OR DRINK",'RED'),(24,'STARVING','BLK'),
+         (27,'A 3D-PRINTED BEAK','YEL'),(37,'FITTED ON','GRN'),(41,'DRINKING ON HER OWN','GRN')],
+  emph={'poacher','face.','beak','eat,','drink,','starving.','3D-printed','fitted','drank','own.'},
+  glue={('the','face.'),('her','own.')},
+  card=('US Fish & Wildlife Service · Mongabay','RECONSTRUCTION · Beauty, Birds of Prey Northwest','REAL STORY'), card_w=41,
+  follow='FOLLOW FOR YT43', follow_w=49))

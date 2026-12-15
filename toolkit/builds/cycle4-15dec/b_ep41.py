@@ -1,0 +1,16 @@
+from gen import build
+build(dict(music='/home/claude/remake/shared/music/B_nature_mystery_n.mp3', dir='ep41', out='ep41_v1.mp4', ep=41,
+  keep_before={15:0.16, 29:0.14, 39:0.14, 50:0.16, 60:0.12},
+  shots=[dict(w=0, clip='v4.mp4', **{'in':0.3,'out':3.8}, z0=1.08, z1=1.2, punch=False),
+         dict(w=15, clip='v2.mp4', **{'in':0.0,'out':3.5}, z0=1.15, z1=1.25),
+         dict(w=26, clip='v2.mp4', **{'in':3.5,'out':6.0}, z0=1.4, z1=1.55),
+         dict(w=29, still='i2.png', s0=1.15, s1=1.4, c0=(.38,.3), c1=(.38,.33)),
+         dict(w=39, still='i1.png', s0=1.4, s1=1.2, c0=(.36,.25), c1=(.38,.28)),
+         dict(w=50, clip='v4.mp4', **{'in':0.0,'out':4.0}, z0=1.05, z1=1.15),
+         dict(w=60, clip='v4.mp4', **{'in':4.0,'out':6.0}, z0=1.2, z1=1.3)],
+  pills=[(0,'NOT A BLOOD CLOT','RED'),(15,'A 3-INCH LEECH','BLK'),(26,'DRINKING HER BLOOD','RED'),(29,'DOWN TO HER LIP','YEL'),
+         (39,'IT HID BACK UP','BLK'),(50,'30 MINUTES TO PULL OUT','YEL'),(60,'STILL ALIVE','GRN')],
+  emph={'clot','crawling','leech','month,','blood.','lip.','grab','slipped','forceps...','alive.'},
+  glue={('her','nose...'),('her','lip.')},
+  card=('NPR · Live Science · BBC Radio Scotland (2014)','RECONSTRUCTION · real case, Edinburgh','REAL CASE'), card_w=50,
+  follow='FOLLOW FOR EPISODE 42', follow_w=58))

@@ -1,0 +1,16 @@
+from gen import build
+build(dict(music='/home/claude/remake/shared/music/C_suspense_lofi_n.mp3', dir='ep40', out='ep40_v1.mp4', ep=40,
+  keep_before={15:0.14, 28:0.16, 35:0.12, 40:0.12},
+  shots=[dict(w=0, clip='v1.mp4', **{'in':2.3,'out':4.8}, z0=1.3, z1=1.45, punch=False),
+         dict(w=11, clip='v1.mp4', **{'in':4.8,'out':6.0}, z0=1.5, z1=1.65),
+         dict(w=15, clip='v2b.mp4', **{'in':0.0,'out':3.0}, z0=1.0, z1=1.05),
+         dict(w=22, clip='v2b.mp4', **{'in':3.0,'out':6.0}, z0=1.08, z1=1.15),
+         dict(w=28, clip='v1.mp4', **{'in':0.0,'out':1.4}, z0=1.1, z1=1.2),
+         dict(w=35, clip='v1.mp4', **{'in':1.4,'out':5.2}, z0=1.15, z1=1.3),
+         dict(w=40, clip='v3.mp4', **{'in':2.0,'out':6.0}, z0=1.15, z1=1.3)],
+  pills=[(0,'NOT JUST A SORE TOE','RED'),(11,'A SPIKE OF YOUR NAIL','YEL'),(15,'IT GROWS INTO YOU','BLK'),(22,'EVERY STEP = DEEPER','RED'),
+         (28,'NUMBED FIRST','BLK'),(35,'PULLED OUT','GRN'),(40,'NEVER GROWS BACK','YEL')],
+  emph={'lump','spike...','toenail.','down','deeper.','numbs','strip','chemical','never'},
+  glue={('big','toe'),('grows','back.')},
+  card=('NHS · NHS podiatry nail-surgery leaflets',"RECONSTRUCTION · see a podiatrist, don't dig",'REAL TREATMENT'), card_w=40,
+  follow='FOLLOW FOR EPISODE 41', follow_w=46))

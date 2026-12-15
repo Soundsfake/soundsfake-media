@@ -1,0 +1,17 @@
+from gen import build
+build(dict(music='/home/claude/remake/shared/music/A_dark_pulse_n.mp3', dir='ep42', out='ep42_v1.mp4', ep=42,
+  keep_before={14:0.14, 24:0.14, 33:0.16, 47:0.16},
+  shots=[dict(w=0, clip='v1.mp4', **{'in':0.0,'out':4.2}, z0=1.25, z1=1.4, punch=False),
+         dict(w=14, clip='v2a.mp4', **{'in':0.0,'out':3.2}, z0=1.05, z1=1.15),
+         dict(w=24, clip='v2a.mp4', **{'in':3.2,'out':6.0}, z0=1.25, z1=1.35),
+         dict(w=29, clip='v2a.mp4', **{'in':0.5,'out':3.0}, z0=1.6, z1=1.75),
+         dict(w=33, clip='v2b.mp4', **{'in':0.3,'out':2.2}, z0=1.05, z1=1.15),
+         dict(w=40, clip='v2b.mp4', **{'in':2.0,'out':3.3}, z0=1.2, z1=1.35),
+         dict(w=44, still='f32.png', s0=1.35, s1=1.6, c0=(.6,.45), c1=(.68,.45)),
+         dict(w=47, clip='v3.mp4', **{'in':0.0,'out':5.6}, z0=1.15, z1=1.3)],
+  pills=[(0,'2:30 AM','RED'),(14,'A COCKROACH','BLK'),(24,'VACUUM? NOPE','YEL'),(29,'WATER? NOPE','YEL'),
+         (33,'OIL','BLK'),(40,'IT BURROWED DEEPER','RED'),(44,'THEN WENT STILL','BLK'),(47,'ALMOST 1 INCH','GRN')],
+  emph={'drilling','head.','cockroach','ear','vacuum','water.','oil...','deeper...','still.','inch'},
+  glue={('his','head.'),('his','ear')},
+  card=('ABC News Darwin · AFP (2014)',"RECONSTRUCTION · see a doctor, don't vacuum",'REAL CASE'), card_w=47,
+  follow='FOLLOW FOR EPISODE 43', follow_w=52))

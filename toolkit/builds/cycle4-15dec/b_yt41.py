@@ -1,0 +1,16 @@
+from gen import build
+build(dict(music='/home/claude/remake/shared/music/B_nature_mystery_n.mp3', dir='yt41', out='yt41_v1.mp4', ep='YT41',
+  keep_before={12:0.14, 16:0.16, 23:0.16, 38:0.14, 46:0.14},
+  shots=[dict(w=0, clip='v1.mp4', **{'in':1.0,'out':5.6}, z0=1.2, z1=1.35, punch=False),
+         dict(w=12, clip='v3.mp4', **{'in':3.4,'out':5.2}, z0=1.25, z1=1.35),
+         dict(w=16, clip='v1.mp4', **{'in':1.8,'out':4.2}, z0=1.5, z1=1.65),
+         dict(w=23, clip='v1r.mp4', **{'in':0.0,'out':3.8}, z0=1.15, z1=1.25),
+         dict(w=32, clip='v2.mp4', **{'in':0.0,'out':4.0}, z0=1.05, z1=1.2),
+         dict(w=38, clip='v4.mp4', **{'in':1.0,'out':3.6}, z0=1.3, z1=1.45),
+         dict(w=46, clip='v3.mp4', **{'in':3.0,'out':6.0}, z0=1.15, z1=1.3)],
+  pills=[(0,'A SLIME SLEEPING BAG','GRN'),(12,'EVERY SINGLE NIGHT','BLK'),(16,'UP TO 1 HOUR TO BUILD','YEL'),(23,'THE EXPERIMENT','BLK'),
+         (32,'BLOOD-SUCKERS','RED'),(38,'NO SLIME: 94% BITTEN','RED'),(46,'IN SLIME: 10%','GRN')],
+  emph={'burps','slime...','sleeps','hour.','pushed','blood-sucking','Ninety-four','bitten.','slime?','ten'},
+  glue={('own','slime...'),('an','hour.')},
+  card=('Grutter et al., Biology Letters (2011)','RECONSTRUCTION · Great Barrier Reef study','REAL SCIENCE'), card_w=38,
+  follow='FOLLOW FOR YT42', follow_w=46))

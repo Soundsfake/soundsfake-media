@@ -1,0 +1,17 @@
+from gen import build
+build(dict(music='/home/claude/remake/shared/music/C_suspense_lofi_n.mp3', dir='yt40', out='yt40_v1.mp4', ep='YT40',
+  keep_before={17:0.14, 21:0.14, 32:0.16, 43:0.16},
+  shots=[dict(w=0, clip='v1c.mp4', **{'in':3.2,'out':4.8}, z0=1.0, z1=1.12, punch=False),
+         dict(w=6, clip='v1.mp4', **{'in':0.3,'out':3.0}, z0=1.05, z1=1.15),
+         dict(w=17, clip='v1.mp4', **{'in':3.0,'out':5.2}, z0=1.15, z1=1.25),
+         dict(w=21, clip='v1c.mp4', **{'in':4.4,'out':6.0}, z0=1.0, z1=1.04),
+         dict(w=25, still='i2.png', s0=1.6, s1=1.9, c0=(.55,.72), c1=(.6,.72)),
+         dict(w=32, clip='v2.mp4', **{'in':2.8,'out':6.0}, z0=1.05, z1=1.15),
+         dict(w=43, clip='v3.mp4', **{'in':0.0,'out':3.0}, z0=1.0, z1=1.08),
+         dict(w=50, clip='v3.mp4', **{'in':3.0,'out':6.0}, z0=1.12, z1=1.25)],
+  pills=[(0,'TOO HEAVY TO BE REAL','RED'),(6,'CUT OPEN ON STAGE','BLK'),(17,'LEAD WEIGHTS','YEL'),(21,'10 WEIGHTS','RED'),
+         (25,'+ FISH FILLETS','BLK'),(32,'$28,760 PRIZE','GRN'),(43,'10 DAYS IN JAIL','RED'),(50,'BOAT TAKEN','BLK')],
+  emph={'heavy...','open','Lead','Ten','fillet.','twenty-nine','jail...','boat.'},
+  glue={('the','crowd.'),('his','boat.')},
+  card=('NBC News · CBS News · Outdoor Life','RECONSTRUCTION · Lake Erie Walleye Trail, 2022','REAL CASE'), card_w=43,
+  follow='FOLLOW FOR YT41', follow_w=50))
