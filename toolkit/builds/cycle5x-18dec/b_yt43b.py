@@ -1,0 +1,17 @@
+from gen import build
+build(dict(style='yt', music='/home/claude/remake/shared/music/D_curious_doc_n.mp3', dir='yt43b', out='yt43b_v1.mp4', ep=None,
+  shots=[dict(w=0, clip='v1.mp4', **{'in':0.0,'out':3.0}, z0=1.05, z1=1.15, punch=False),
+         dict(w=4, clip='v3.mp4', **{'in':0.0,'out':2.0}, z0=1.0, z1=1.08),
+         dict(w=8, clip='v4.mp4', **{'in':0.0,'out':2.4}, z0=1.05, z1=1.15),
+         dict(w=17, clip='v2.mp4', **{'in':0.0,'out':3.0}, z0=1.0, z1=1.08),
+         dict(w=23, clip='v3.mp4', **{'in':0.0,'out':2.3}, z0=1.15, z1=1.25),
+         dict(w=30, still='d3.png', s0=1.15, s1=1.3, c0=(0.6,0.35), c1=(0.62,0.33)),
+         dict(w=36, still='d1.png', s0=1.05, s1=1.3, c0=(0.5,0.5), c1=(0.5,0.53)),
+         dict(w=44, clip='v2.mp4', **{'in':3.0,'out':6.0}, z0=1.05, z1=1.15),
+         dict(w=50, clip='v3.mp4', **{'in':2.3,'out':5.0}, z0=1.05, z1=1.15),
+         dict(w=59, clip='v4.mp4', **{'in':3.5,'out':6.0}, z0=1.0, z1=1.1)],
+  pills=[(0,'HOW DOLPHINS SLEEP','BLK'),(4,'HALF A BRAIN AT A TIME','BLK'),(8,'EVERY BREATH IS A CHOICE','BLK'),(23,'ONE HALF ASLEEP','BLK'),
+         (36,'ONE EYE OPEN','BLK'),(50,'SWAP EVERY FEW HOURS','BLK'),(59,'~8 HOURS A DAY','BLK')],
+  emph={'half','brain.','breath','awake,','open,','sharks','swap.','eight'},
+  card=('UT Marine Science Inst. · Sci. American · Live Science','RECONSTRUCTION · AI visuals, real science','REAL SCIENCE'), card_w=50,
+  follow='FOLLOW FOR ANIMAL ANSWERS', follow_w=59))
