@@ -1,0 +1,15 @@
+from gen import build
+build(dict(style='yt', music='/home/claude/remake/shared/music/D_curious_doc_n.mp3', dir='yt44', out='yt44_v1.mp4', ep=None,
+  shots=[dict(w=0, clip='v1.mp4', **{'in':0.0,'out':2.6}, z0=1.0, z1=1.06, punch=False),
+         dict(w=4, clip='v1.mp4', **{'in':2.6,'out':5.6}, z0=1.1, z1=1.2),
+         dict(w=6, clip='v2.mp4', **{'in':0.0,'out':3.0}, z0=1.0, z1=1.08),
+         dict(w=14, clip='v2.mp4', **{'in':3.0,'out':6.0}, z0=1.08, z1=1.15),
+         dict(w=20, still='i2.png', s0=1.1, s1=1.45, c0=(0.55,0.32), c1=(0.62,0.33)),
+         dict(w=29, clip='v2.mp4', **{'in':2.0,'out':5.0}, z0=1.25, z1=1.35),
+         dict(w=38, clip='v3.mp4', **{'in':0.0,'out':3.0}, z0=1.0, z1=1.1),
+         dict(w=46, clip='v3.mp4', **{'in':1.0,'out':3.0}, z0=1.3, z1=1.45),
+         dict(w=52, clip='v3.mp4', **{'in':3.0,'out':4.6}, z0=1.1, z1=1.15)],
+  pills=[(0,'TRY IT NOW','BLK'),(6,'THE CEREBELLUM','BLK'),(20,'IT PREDICTS THE TICKLE','BLK'),(38,'THE ROBOT EXPERIMENT','BLK'),(52,'A DELAY = IT TICKLES','BLK')],
+  emph={"can't.",'cerebellum,','predicts','down','robot.','delay...','tickled.'},
+  card=('Blakemore, Wolpert & Frith · UCL (1998–2000)','RECONSTRUCTION · AI visuals, real study','REAL SCIENCE'), card_w=46,
+  follow='FOLLOW FOR MORE WEIRD SCIENCE', follow_w=52))

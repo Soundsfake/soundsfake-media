@@ -1,0 +1,15 @@
+from gen import build
+build(dict(music='/home/claude/remake/shared/music/C_suspense_lofi_n.mp3', dir='ep43', out='ep43_v1.mp4', ep=43,
+  shots=[dict(w=0, clip='v1c.mp4', **{'in':2.8,'out':5.0}, z0=1.0, z1=1.12, punch=False),
+         dict(w=9, clip='v2.mp4', **{'in':0.0,'out':3.0}, z0=1.05, z1=1.15),
+         dict(w=14, clip='v1c.mp4', **{'in':0.0,'out':2.6}, z0=1.0, z1=1.08),
+         dict(w=26, clip='v2.mp4', **{'in':3.0,'out':6.0}, z0=1.15, z1=1.3),
+         dict(w=40, clip='v2.mp4', **{'in':0.0,'out':3.0}, z0=1.3, z1=1.4),
+         dict(w=48, clip='v1c.mp4', **{'in':1.2,'out':3.0}, z0=1.1, z1=1.2),
+         dict(w=55, clip='v1c.mp4', **{'in':3.0,'out':5.2}, z0=1.15, z1=1.3),
+         dict(w=61, clip='v1c.mp4', **{'in':5.0,'out':6.0}, z0=1.1, z1=1.2)],
+  pills=[(0,'A CORE IN YOUR TOE','RED'),(9,'IT POINTS INTO YOU','YEL'),(14,'WHERE YOUR SHOE RUBS','BLK'),(26,'A CONE OF DEAD SKIN','RED'),
+         (40,'EVERY STEP = DEEPER','BLK'),(48,'SHAVED FIRST','BLK'),(55,'CORE OUT','GRN'),(61,'PAIN GONE','YEL')],
+  emph={'core...','INTO','corn','cone','bone.','pebble.','whole','stops.'},
+  card=('NHS · American Family Physician (2002)',"RECONSTRUCTION · see a podiatrist, don't cut",'REAL TREATMENT'), card_w=55,
+  follow='FOLLOW FOR EPISODE 44', follow_w=61))

@@ -1,0 +1,15 @@
+from gen import build
+build(dict(music='/home/claude/remake/shared/music/B_nature_mystery_n.mp3', dir='ep44', out='ep44_v1.mp4', ep=44,
+  shots=[dict(w=0, clip='v1.mp4', **{'in':2.5,'out':4.8}, z0=1.15, z1=1.3, punch=False),
+         dict(w=10, clip='v1.mp4', **{'in':0.0,'out':2.5}, z0=1.05, z1=1.12),
+         dict(w=12, clip='v2c.mp4', **{'in':0.0,'out':2.0}, z0=1.0, z1=1.08),
+         dict(w=18, clip='v2c.mp4', **{'in':4.0,'out':6.0}, z0=1.08, z1=1.18),
+         dict(w=24, clip='v2c.mp4', **{'in':0.5,'out':3.0}, z0=1.15, z1=1.25),
+         dict(w=37, clip='v3.mp4', **{'in':0.0,'out':5.0}, z0=1.05, z1=1.15),
+         dict(w=42, clip='v1.mp4', **{'in':1.5,'out':5.5}, z0=1.2, z1=1.35),
+         dict(w=50, still='i1e.png', s0=1.2, s1=1.35, c0=(0.55,0.35), c1=(0.6,0.33))],
+  pills=[(0,'THAT CRUST IS A ROCK','RED'),(10,'TARTAR','YEL'),(12,'PLAQUE + CALCIUM','BLK'),(24,'SPIT GLANDS RIGHT THERE','BLK'),
+         (37,"BRUSHING WON'T MOVE IT",'RED'),(42,'SCRAPED OFF','GRN'),(50,"DON'T TRY IT YOURSELF",'YEL')],
+  emph={'rock.','tartar.','calcium','hardens,','fastest','glands',"can't",'chunks.'},
+  card=('Colgate · Aspen Dental · Mayo Clinic','RECONSTRUCTION · see your hygienist','REAL TREATMENT'), card_w=42,
+  follow='FOLLOW FOR EPISODE 45', follow_w=50))

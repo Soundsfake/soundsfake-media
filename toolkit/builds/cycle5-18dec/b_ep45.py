@@ -1,0 +1,15 @@
+from gen import build
+build(dict(dir='ep45', out='ep45_v1.mp4', ep=45,
+  shots=[dict(w=0, clip='v1.mp4', **{'in':3.0,'out':4.8}, z0=1.3, z1=1.45, punch=False),
+         dict(w=8, clip='v1.mp4', **{'in':0.8,'out':3.0}, z0=1.15, z1=1.25),
+         dict(w=11, clip='v2.mp4', **{'in':0.0,'out':2.0}, z0=1.0, z1=1.08),
+         dict(w=18, clip='v2.mp4', **{'in':2.0,'out':3.5}, z0=1.08, z1=1.15),
+         dict(w=26, clip='v2.mp4', **{'in':3.0,'out':4.2}, z0=1.25, z1=1.35),
+         dict(w=35, clip='v1.mp4', **{'in':1.0,'out':3.5}, z0=1.2, z1=1.35),
+         dict(w=44, clip='v1.mp4', **{'in':3.0,'out':4.8}, z0=1.4, z1=1.55),
+         dict(w=50, clip='v3.mp4', **{'in':4.3,'out':6.0}, z0=1.2, z1=1.3)],
+  pills=[(0,'NOT DIRT','RED'),(8,'AN EAR BLACKHEAD','YEL'),(11,'PACKED WITH OIL GLANDS','BLK'),(26,'AIR TURNS IT BLACK','BLK'),
+         (35,'A TINY LOOP','BLK'),(44,'THE WHOLE PLUG','GRN'),(50,"DON'T DIG",'RED')],
+  emph={'dirt.','blackhead.','oil','shampoo','black.','loop...','whole','slides'},
+  card=("Medical News Today · dermatologists via Men's Health",'RECONSTRUCTION · see a dermatologist','REAL TREATMENT'), card_w=44,
+  follow='FOLLOW FOR EPISODE 46', follow_w=50))
