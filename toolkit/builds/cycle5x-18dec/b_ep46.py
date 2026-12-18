@@ -1,6 +1,6 @@
 from gen import build
 build(dict(music='/home/claude/remake/shared/music/A_dark_pulse_n.mp3', dir='ep46', out='ep46_v1.mp4', ep=46,
-  shots=[dict(w=0, clip='v1.mp4', **{'in':3.4,'out':5.8}, z0=1.0, z1=1.1, punch=False),
+  shots=[dict(w=0, clip='v1.mp4', **{'in':2.6,'out':4.2}, z0=1.0, z1=1.1, punch=False),
          dict(w=7, clip='v1.mp4', **{'in':0.0,'out':2.0}, z0=1.1, z1=1.2),
          dict(w=10, clip='v2.mp4', **{'in':0.0,'out':3.0}, z0=1.0, z1=1.08),
          dict(w=16, clip='v3.mp4', **{'in':0.0,'out':3.0}, z0=1.0, z1=1.08),
@@ -9,7 +9,7 @@ build(dict(music='/home/claude/remake/shared/music/A_dark_pulse_n.mp3', dir='ep4
          dict(w=38, still='i1z.png', s0=1.0, s1=1.15, c0=(0.5,0.5), c1=(0.52,0.48)),
          dict(w=44, clip='v4.mp4', **{'in':0.0,'out':3.0}, z0=1.0, z1=1.08),
          dict(w=52, clip='v4.mp4', **{'in':3.0,'out':5.5}, z0=1.08, z1=1.18),
-         dict(w=59, clip='v1.mp4', **{'in':2.6,'out':6.0}, z0=1.0, z1=1.08)],
+         dict(w=59, clip='v1.mp4', **{'in':2.2,'out':4.2}, z0=1.0, z1=1.08)],
   pills=[(0,'NOT A SPLINTER','RED'),(7,"IT'S A HAIR",'YEL'),(10,'FRESHLY CUT = SHARP','BLK'),(22,'BURIED LIKE A NEEDLE','RED'),
          (28,'BARBERS GET THEM','BLK'),(44,'FOLLOW THE PATH IN','BLK'),(59,'WHOLE HAIR OUT','GRN')],
   emph={'wood...','HAIR.','sharp','stab','needle.','Barbers,','hairdressers','whole','out.'},
