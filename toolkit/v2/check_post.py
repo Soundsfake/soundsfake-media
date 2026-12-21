@@ -12,7 +12,7 @@ from collections import Counter
 from datetime import datetime
 
 SLOTS = {  # (weekday_ok_times, weekend_ok_times)
-    'facebook': ({'06:30'}, {'05:50', '09:30'}),     # 09:30 = weekend second-reel test (cycle 7)
+    'facebook': ({'06:00'}, {'05:50', '09:30'}),     # 09:30 = weekend second-reel test (cycle 7)
     'instagram': ({'16:00', '21:00'}, {'16:00', '21:00'}),  # 21:00 = H20 timing test
     'youtube': ({'16:00'}, {'16:00'}),
     'tiktok': ({'19:30'}, {'19:30'}),
