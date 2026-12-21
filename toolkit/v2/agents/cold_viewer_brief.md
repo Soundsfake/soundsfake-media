@@ -1,3 +1,5 @@
+# RETIRED 21 Dec 2026 (owner: "only any good if it can add value"). Failed calibration; its critic notes overlap the QC checker and shot planner. Replaced by real-audience hook tests (Instagram Trial Reels). Kept for the record only.
+
 # Sounds Fake — Cold Viewer panel (V2, advisory, pre-publish)
 
 Purpose: predict, before posting, whether strangers will (a) stay past 3 seconds and (b) SEND the video to
