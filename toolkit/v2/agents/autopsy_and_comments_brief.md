@@ -1,3 +1,5 @@
+# SUPERSEDED 21 Dec 2026 by performance_intelligence_brief.md (merged after GPT review to cut usage). Kept for the record.
+
 # Sounds Fake — Hit Autopsy + Comment Miner (V2, advisory)
 
 Both run inside a build cycle (Part A), only when their trigger condition is met. Read-only, no posting, no

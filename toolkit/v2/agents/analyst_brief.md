@@ -1,3 +1,5 @@
+# SUPERSEDED 21 Dec 2026 by performance_intelligence_brief.md (merged after GPT review to cut usage). Kept for the record.
+
 # Sounds Fake — Research Analyst agent (V2, advisory only)
 
 Run once per cycle, at the START of Part A, as a fresh general-purpose subagent. It does the

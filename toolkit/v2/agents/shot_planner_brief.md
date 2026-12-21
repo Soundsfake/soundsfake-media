@@ -20,7 +20,7 @@ QC checker fails seen:
 - Same clip reused 3+ times in ~20 s; hook frame that gives away the payoff the voice saves for later.
 - Visual not matching the line (woman shot on a "brush their hair" line with no brush; "peeled grape" that isn't
   peeled); hand-drawn overlays that look pasted on; cyst/size jumps between cuts.
-- First 10 s must be moving video; realistic object sizes; no drip/gore.
+- First frame = the payoff image, big and clear, first line finished by ~1.5 s (motion in the first 10 s is a DEFAULT, not mandatory, since 21 Dec: no link found between opening motion and FB hold/views, n=15); realistic object sizes; no drip/gore.
 - Code-drawn extraction diagrams (a flat block "channel" with the sac rising) looked pasted-on and failed QC
   (21 Dec). A cut/extraction beat needs either clean generated footage or a line that doesn't promise one.
 
@@ -49,6 +49,11 @@ For each script:
    the hook is deliberately payoff-first.
 5. List the minimum generations needed (images, video clips) and an estimated credit cost (image 190, Veo 6 s
    1,091, Kling 5 s 2,121).
-6. Verdict per script: BUILD AS IS / BUILD WITH FIXES / REWRITE (if a core line has no makeable clean shot).
+6. CLAIM CHECK (before any credit is spent): list every number, cause, risk and treatment claim in the script and
+   on-screen labels. Verify each with web search against 2 reputable sources (NHS, AAD, DermNet, Mayo, CDC,
+   peer-reviewed papers, museum/university pages for animals). Mark each VERIFIED (with the 2 sources), OVERSTATED
+   (give the accurate wording) or UNSUPPORTED (RED: cut or replace). Contentious claims block the build until fixed.
+7. Verdict per script: BUILD AS IS / BUILD WITH FIXES / REWRITE (if a core line has no makeable clean shot or a core
+   claim fails).
 
 Output <OUT>/plan.md, max ~500 words per script, and return it.
