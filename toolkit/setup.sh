@@ -17,4 +17,4 @@ done
 command -v ffmpeg >/dev/null || { apt-get update -qq && apt-get install -y -qq ffmpeg; }
 python3 -c "import numpy, PIL" 2>/dev/null || pip install --break-system-packages -q numpy pillow
 python3 -c "import sys; sys.path.insert(0,'$R/engine'); import sf_engine as E; print('engine OK', E.W, E.H, E.FPS)"
-echo "Workspace ready at $R. Newest builder: $R/cycle5-18dec/gen.py (config examples beside it). Older builds are in toolkit/archive/builds and are not copied. Rules: the saved skills sounds-fake-video-process and sounds-fake-engagement-expert."
+echo "Workspace ready at $R. Newest builder: $R/current/build.py, with prep.py beside it. More config examples: $R/cycle5-18dec. Older builds are in toolkit/archive/builds and are not copied. Rules: the saved skills sounds-fake-video-process and sounds-fake-engagement-expert."

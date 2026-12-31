@@ -10,7 +10,7 @@ Backed up 29 Nov 2026, tidied 31 Dec 2026, so a new Claude chat can rebuild epis
 | `fonts/` | Montserrat (captions), Anton (covers). OFL-licensed. |
 | `covers/make.py` | The cover title helper (`title()`). Episode `make_cover.py` scripts exec the top of it. |
 | `assets/music_bed.mp3` | The shared music bed (the owner's ElevenLabs generation) used on every episode. |
-| `builds/` | Build scripts still worth copying: the hit videos (`ep18`, `ep21` = Ep 22 tonsil stones, `ep28`) and the December builder. **Newest builder: `builds/cycle5-18dec/gen.py`.** |
+| `builds/` | Build scripts still worth copying: the hit videos (`ep18`, `ep21` = Ep 22 tonsil stones, `ep28`) and the December builder. **Newest builder: `builds/current/build.py`** (instructions at the top of the file). |
 | `archive/` | Old build scripts and retired agent briefs. Kept for reference. `setup.sh` does not copy them. |
 | `setup.sh` | Recreates `/home/claude/remake/...` (the paths the scripts use) and installs ffmpeg, numpy and pillow. |
 
