@@ -1,6 +1,6 @@
 # Sounds Fake production toolkit (permanent: do not delete)
 
-Backed up 29 Nov 2026 so a new Claude chat can rebuild episodes exactly as before. The rest of this repo is temporary media hosting for Metricool. Media files get `git rm`'d after scheduling. **`toolkit/` stays.**
+Backed up 29 Nov 2026, tidied 31 Dec 2026, so a new Claude chat can rebuild episodes exactly as before. The rest of this repo is temporary media hosting for Metricool. Media files get `git rm`'d after scheduling. **`toolkit/` stays.**
 
 ## Contents
 
@@ -10,13 +10,14 @@ Backed up 29 Nov 2026 so a new Claude chat can rebuild episodes exactly as befor
 | `fonts/` | Montserrat (captions), Anton (covers). OFL-licensed. |
 | `covers/make.py` | The cover title helper (`title()`). Episode `make_cover.py` scripts exec the top of it. |
 | `assets/music_bed.mp3` | The shared music bed (the owner's ElevenLabs generation) used on every episode. |
-| `builds/<episode>/` | Every episode build script, Ep 7–21. **Newest template: `builds/eptl/build.py`** (Ep 21, tongue parasite): clips + crossfaded cutaway stages + the YouTube-safe `CleanOpen` + `YT=1` / `EP=N` switches. `builds/ep21/build_ep21.py` (Tonsil Stones, aired as Ep 22) adds the measured pause insertion. |
+| `builds/` | Build scripts still worth copying: the hit videos (`ep18`, `ep21` = Ep 22 tonsil stones, `ep28`) and the December builder. **Newest builder: `builds/cycle5-18dec/gen.py`.** |
+| `archive/` | Old build scripts and retired agent briefs. Kept for reference. `setup.sh` does not copy them. |
 | `setup.sh` | Recreates `/home/claude/remake/...` (the paths the scripts use) and installs ffmpeg, numpy and pillow. |
 
 ## Using it in a new chat
 
 1. Attach the repo with push access (owner `Soundsfake`, repo `soundsfake-media`), clone it to `/home/claude/soundsfake-media`, then run `bash toolkit/setup.sh`.
-2. For each episode, follow claude/MASTER-HANDOVER.md in the claude.ai project ("Faceless Videos Channel").
+2. For each episode, follow the saved skills and claude/START-HERE.md in the claude.ai project ("Sounds Fake Studio").
 
 ## Engine quick reference
 
@@ -33,8 +34,4 @@ Backed up 29 Nov 2026 so a new Claude chat can rebuild episodes exactly as befor
 - `E.mix(DUR, vo_t, music=..., sfx=[(path_or_array, t, dB)], music_db_gap=-17)`: use -21 for pauses longer than 0.5 s.
 - `E.render(out, DUR, shots, overlays, audio, frames_dir, frame_times)` renders the video and writes key frames for the contact sheet.
 
-**Cover as the last 0.4 s, at -14 LUFS:**
-
-```
-ffmpeg -i epN_v7.mp4 -loop 1 -t 0.4 -i cover.jpg -f lavfi -t 0.4 -i anullsrc=r=44100:cl=stereo -filter_complex "[0:a]aresample=44100[a0];[1:v]scale=1080:1920,fps=30,format=yuv420p,setsar=1[v1];[0:v]fps=30,format=yuv420p,setsar=1[v0];[v0][a0][v1][2:a]concat=n=2:v=1:a=1[v][a]" -map "[v]" -map "[a]" -c:v libx264 -preset veryfast -crf 18 -c:a aac -b:a 192k -movflags +faststart epN_final.mp4
-```
+The old 0.4 s cover frame at the end of videos is no longer used (since 30 Nov 2026).
