@@ -5,7 +5,7 @@ Work in a new folder with assets/ and out/ inside it, and run from that folder.
   assets/<vo>.wav and <vo>.json   made by prep.py from the voice file and its word timings
 
 Config keys:
-  out    file name            vo    name used in prep.py       tail   seconds after the last word
+  out    file name            vo    name used in prep.py       tail   seconds after the last word, 0.4 at most
   keep   {word index: pause in seconds kept before that word}
   shots  [(first word index, 'clip.mp4', source in, source out, {z0, z1, c0, c1, dt, punch}), ...]
          a still is the same with 'x.png', 0, 0. dt shifts the cut. Keep playback speed close to 1.
@@ -14,6 +14,8 @@ Config keys:
   card   (line 1, line 2, 'SOURCES') with card_w=(from word, to word)
   ep     'EP. N' (leave out on YouTube)   follow, follow_w   'FOLLOW FOR EPISODE N+1' (leave out on YouTube)
   sfx    [('file.mp3', word index, offset, dB, seconds or 0)]
+Dead space: build() prints a DEAD SPACE line for every loose pause, long ending or stretch over 3 seconds with
+nothing new. Fix each one, or be able to say why it stays. Pauses named in keep count as deliberate.
 """
 import json,os,sys
 sys.path.insert(0,'/home/claude/remake/engine')
@@ -33,6 +35,20 @@ class Clip(E.ClipShot):
         cx=s.c[0][0]+(s.c[1][0]-s.c[0][0])*u; cy=s.c[0][1]+(s.c[1][1]-s.c[0][1])*u
         vw,vh=E.W/z,E.H/z; x=min(max(cx*E.W-vw/2,0),E.W-vw); y=min(max(cy*E.H-vh/2,0),E.H-vh)
         return im.resize((E.W,E.H),Image.LANCZOS,box=(x,y,x+vw,y+vh))
+def dead_space(c,W,D,cuts):
+    """List loose pauses, a long ending and stretches with no new shot or label"""
+    out=[]
+    for i in range(1,len(W)):
+        g=W[i]['start']-W[i-1]['end']
+        if g>.3 and i not in c.get('keep',{}): out.append(f"{g:.2f}s pause at {W[i-1]['end']:.1f}s before '{W[i]['text']}'")
+        if g>.6: out.append(f"{g:.2f}s pause at {W[i-1]['end']:.1f}s is long even for a deliberate one")
+    if D-W[-1]['end']>.4+1e-6: out.append(f"{D-W[-1]['end']:.2f}s after the last word: trim to 0.4s or less")
+    ev=sorted(set([0.]+list(cuts)+[W[p[0]]['start'] for p in c['pills'] if p[0]<len(W)]+[D]))
+    for a,b in zip(ev,ev[1:]):
+        if b-a>3: out.append(f"{a:.1f}s to {b:.1f}s has no new shot or label: check something changes in the picture")
+    for x in out: print('DEAD SPACE:',x)
+    if not out: print('DEAD SPACE: none found')
+    return out
 def build(c):
     words=json.load(open(A+c['vo']+'.json'))['words']; vo=E.decode(A+c['vo']+'.wav')
     vo_t,_,W,_=E.tighten(vo,words,keep=.14,keep_before=c.get('keep',{}))
@@ -43,6 +59,7 @@ def build(c):
         o={a:b for a,b in s[4].items() if a!='dt'}
         if s[1].endswith('.mp4'): shots.append(Clip(s[1],t0,t1,s[2],s[3],punch=o.pop('punch',k>0),**o)); print(k,s[1],round(t0,2),round(t1,2),'speed',round((s[3]-s[2])/(t1-t0),2))
         else: shots.append(E.StillShot(A+s[1],t0,t1,s0=o.get('z0',1),s1=o.get('z1',1.1),c0=o.get('c0',(.5,.5)),c1=o.get('c1',o.get('c0',(.5,.5))))); print(k,s[1],round(t0,2),round(t1,2))
+    dead_space(c,W,D,[S(x[0])+x[4].get('dt',0) for x in sh[1:]])
     E.GLUE|=set(c.get('glue',set()))
     caps=E.caption_overlays(W,set(c['emph']),y=1450,end_pad=.35); caps[0].pop=False; ov=list(caps)
     for w0,w1,txt,col in c['pills']:
